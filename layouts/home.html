@@ -1,10 +1,14 @@
 {{ define "main" }}
 <section class="opening">
+  <h1 class="home-title">{{ site.Params.tagline }}</h1>
   <blockquote>
     <p>{{ site.Params.quote }}</p>
     <footer><a href="{{ site.Params.quotePath | relLangURL }}">{{ site.Params.quoteRef }}</a></footer>
   </blockquote>
   <p class="lede">{{ .Description }}</p>
+  {{ with site.GetPage (cond (eq site.Language.Lang "en") "/what-is-stoicism" "/khac-ky-la-gi") }}
+  <p class="topic-line">{{ i18n "newHere" }} <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+  {{ end }}
   {{ with site.GetPage "/topics" }}
   <p class="topic-line">{{ i18n "byTopic" }}
     {{- range $i, $t := .Pages.ByTitle }}{{ if $i }},{{ end }} <a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}.</p>

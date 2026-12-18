@@ -29,27 +29,31 @@ title = "Bình An"
 weight = 1
 [languages.vi.params]
 brand = "Bình An"
-tagline = "Khắc kỷ, đọc từ nguyên bản"
+tagline = "Chủ nghĩa Khắc kỷ, đọc từ nguyên bản"
 author = "Kênh Bình An"
 quote = "Có những thứ nằm trong tay ta, có những thứ không."
 quoteRef = "Epictetus, Sổ tay, đoạn 1"
 quotePath = "bai-viet/hai-cai-gio/"
 [[languages.vi.menus.main]]
+name = "Khắc kỷ là gì?"
+pageRef = "/khac-ky-la-gi"
+weight = 1
+[[languages.vi.menus.main]]
 name = "Bài viết"
 pageRef = "/bai-viet"
-weight = 1
+weight = 2
 [[languages.vi.menus.main]]
 name = "Sổ tay"
 pageRef = "/so-tay"
-weight = 2
+weight = 3
 [[languages.vi.menus.main]]
 name = "Chủ đề"
 pageRef = "/topics"
-weight = 3
+weight = 4
 [[languages.vi.menus.main]]
 name = "Giới thiệu"
 pageRef = "/gioi-thieu"
-weight = 4
+weight = 5
 
 [languages.en]
 contentDir = "content/en"
@@ -65,21 +69,25 @@ quote = "Some things are in our hands; some are not."
 quoteRef = "Epictetus, Handbook 1"
 quotePath = "posts/epictetus-what-is-really-in-your-hands/"
 [[languages.en.menus.main]]
+name = "What is Stoicism?"
+pageRef = "/what-is-stoicism"
+weight = 1
+[[languages.en.menus.main]]
 name = "Readings"
 pageRef = "/posts"
-weight = 1
+weight = 2
 [[languages.en.menus.main]]
 name = "Enchiridion"
 pageRef = "/enchiridion"
-weight = 2
+weight = 3
 [[languages.en.menus.main]]
 name = "Topics"
 pageRef = "/topics"
-weight = 3
+weight = 4
 [[languages.en.menus.main]]
 name = "About"
 pageRef = "/about"
-weight = 4
+weight = 5
 
 [markup.goldmark.renderer]
 unsafe = false

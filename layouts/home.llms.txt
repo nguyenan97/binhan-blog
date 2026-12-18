@@ -5,6 +5,19 @@
 
 {{ if $en }}Notes for citing: quotations come from the translation named on each page. The "slow reading" and exercises are the channel's own interpretation, not the ancient author's words.{{ else }}Lưu ý khi trích dẫn: lời trích lấy từ bản dịch ghi trên từng trang. Phần "Đọc chậm" và bài tập là cách đọc riêng của kênh, không phải lời của tác giả cổ đại.{{ end }}
 
+{{- with site.GetPage (cond $en "/what-is-stoicism" "/khac-ky-la-gi") }}
+
+## {{ if $en }}Start here{{ else }}Bắt đầu{{ end }}
+
+- [{{ .Title }}]({{ .Permalink }}): {{ .Params.answer }}
+{{- end }}
+{{- with site.GetPage "/topics" }}
+
+## {{ .Title }}
+{{ range .Pages.ByTitle }}
+- [{{ .LinkTitle }}]({{ .Permalink }}): {{ .Description }}
+{{- end }}
+{{- end }}
 {{- with site.GetPage (cond $en "/enchiridion" "/so-tay") }}
 
 ## {{ .Title }}

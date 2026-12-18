@@ -53,6 +53,7 @@ main, .masthead, .colophon { width: min(100% - 3rem, calc(var(--margin) + var(--
 /* Opening: the one loud thing on the site. */
 .opening { padding-block: clamp(3.5rem, 11vw, 8rem) clamp(3rem, 7vw, 5rem); max-width: 56rem; }
 .opening blockquote { margin: 0; }
+.home-title { margin: 0 0 1.6rem; font-size: 1rem; font-weight: 400; font-style: italic; color: var(--ink-soft); }
 .opening blockquote p {
   margin: 0;
   font-size: clamp(2.5rem, 7.4vw, 5.6rem);

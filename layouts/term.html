@@ -1,4 +1,5 @@
 {{ define "main" }}
 <header class="row page-title"><div class="col"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></header>
+{{ with .Content }}<div class="row"><div class="col prose">{{ . }}</div></div>{{ end }}
 <section class="index">{{ range .Pages.ByDate.Reverse }}{{ partial "entry.html" . }}{{ end }}</section>
 {{ end }}

@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="reading">
+  <header class="row page-title"><div class="col">
+    <h1>{{ cond (eq site.Language.Lang "en") "This page isn't here" "Không có trang này" }}</h1>
+    <p class="lede">{{ cond (eq site.Language.Lang "en") "The link may be old, or the post isn't published yet. Try one of these:" "Có thể đường dẫn đã cũ, hoặc bài chưa đăng. Bạn thử mở:" }}</p>
+  </div></header>
+  <div class="row"><div class="col prose"><ul>
+    <li><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></li>
+    {{- range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+  </ul></div></div>
+</article>
+{{ end }}
