@@ -7,7 +7,10 @@ Stdlib only. Reads, never writes, the video dossiers:
   <video>/publishing/youtube-en.md  EN title and description
   <video>/exports/*.full-vN.vi.srt  timing: paragraph start times, chapter placement
   <video>/exports/*.full-vN.en.srt  English text, grouped into the Vietnamese paragraphs
-Also reads blog/data/videos.json (YouTube IDs, see fetch_videos.py).
+Also reads blog/data/videos.json (YouTube IDs, see fetch_videos.py) and, when present,
+blog/tools/articles/<code>.md: a long reading written for the web (blocks "=== vi" and
+"=== en", optional first line "description: ..."). The narration then goes under its own
+heading and the article follows it; the article's description replaces the summary.
 
 Writes blog/content/vi/bai-viet/<slug>.md and blog/content/en/posts/<en-slug>.md,
 linked by translationKey = video code. A post's date is the video's posting time
@@ -32,6 +35,7 @@ SCHEDULE = GROUP / "00-lich-dang-2026-11-16.md"
 OUT_VI = BLOG / "content" / "vi" / "bai-viet"
 OUT_EN = BLOG / "content" / "en" / "posts"
 VIDEOS = BLOG / "data" / "videos.json"
+ARTICLES = BLOG / "tools" / "articles"
 
 ROW = re.compile(
     r"^\| (\d+) \| \**T\d (\d{1,2})/(\d{1,2})\** \| (\d\d:\d\d) \| "
@@ -228,6 +232,26 @@ def render(fields: list[tuple[str, str]], body: list[str], notes: list[str], not
     return "\n\n".join(parts).rstrip() + "\n"
 
 
+def read_article(code: str) -> dict[str, tuple[str, str]]:
+    """lang -> (description, markdown body) from tools/articles/<code>.md; {} if none."""
+    path = ARTICLES / f"{code}.md"
+    if not path.exists():
+        return {}
+    out = {}
+    for block in re.split(r"^=== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
+        lang, _, text = block.partition("\n")
+        m = re.match(r"description: (.+)\n", text)
+        desc = m.group(1).strip() if m else ""
+        out[lang.strip()] = (desc, (text[m.end():] if m else text).strip())
+    return out
+
+
+def with_article(body: list[str], article: tuple[str, str] | None, heading: str) -> list[str]:
+    if not article:
+        return body
+    return [f"## {heading}", *body, article[1]]
+
+
 def build(row: dict, dossier: Path, videos: dict) -> dict:
     code = row["code"]
     video = videos.get(code, {})
@@ -254,13 +278,18 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
         ("video_code", toml_str(code)),
         ("format", toml_str("Long" if long else "Short")),
     ]
-    vi_fields = [("title", toml_str(row["title"])), ("description", toml_str(summary)), *common]
+    article = read_article(code)
+    art_vi = article.get("vi")
+    body = with_article(body, art_vi, "Lời đọc trong video")
+    vi_fields = [("title", toml_str(row["title"])),
+                 ("description", toml_str(art_vi[0] if art_vi and art_vi[0] else summary)), *common]
     if topic:
         vi_fields.append(("topics", f"[{toml_str(topic)}]"))
     result = {
         "code": code, "draft": draft, "id": video.get("id", "-"),
         "vi": (OUT_VI / f"{slug}.md", render(vi_fields, body, notes, "Nguồn và ghi chú")),
-        "vi_info": f"words={len(script.split()):>5} chap={placed}/{len(chapters)} srt={bool(starts)}",
+        "vi_info": f"words={len(script.split()):>5} chap={placed}/{len(chapters)} srt={bool(starts)}"
+                   + (" article" if art_vi else ""),
     }
 
     yt_en_path = dossier / "publishing" / "youtube-en.md"
@@ -274,8 +303,11 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
             body_en, placed_en = with_chapters(blocks, chapters_en)
         else:
             body_en, placed_en = [t for _, t in blocks], 0
+        art_en = article.get("en")
+        body_en = with_article(body_en, art_en, "The narration")
         if title:
-            en_fields = [("title", toml_str(title)), ("description", toml_str(summary_en)), *common]
+            en_fields = [("title", toml_str(title)),
+                         ("description", toml_str(art_en[0] if art_en and art_en[0] else summary_en)), *common]
             if topic in TOPIC_EN:
                 en_fields.append(("topics", f"[{toml_str(TOPIC_EN[topic])}]"))
             result["en"] = (OUT_EN / f"{slugify(title)}.md",
