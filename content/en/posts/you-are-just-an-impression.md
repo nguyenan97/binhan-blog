@@ -9,7 +9,7 @@ format = "Short"
 answer = "At the end of Enchiridion 1, Epictetus advises saying to every harsh impression: \"you are an appearance, and not at all what you appear to be.\" Then examine whether the matter is in your power; if not, be ready to say it is nothing to you, meaning it has no say over your inner calm."
 about = ["Epictetus"]
 cites = "Epictetus, Enchiridion 1, translated by George Long (1877)"
-faq = [["Where is the line \"you are just an impression\"?", "At the end of section 1 of Epictetus' Enchiridion. See Enchiridion 1."], ["What is an \"impression\" in Stoicism?", "What appears in the mind when we encounter something, along with a feeling and a quick conclusion. Stoics practiced examining impressions before agreeing with them."], ["Does \"it is nothing to me\" mean not caring?", "No. In the channel's reading, it means things outside your power don't decide your inner peace; you still do your part."]]
+faq = [["Where is the line \"you are just an impression\"?", "At the end of section 1 of Epictetus' Enchiridion. See Enchiridion 1."], ["What is an \"impression\" in Stoicism?", "What appears in the mind when we encounter something, along with a feeling and a quick conclusion. Stoics practiced examining impressions before agreeing with them."], ["Does \"it is nothing to me\" mean not caring?", "No. It means things outside your power don't decide your inner peace; you still do your part."]]
 topics = ["Emotions"]
 +++
 
@@ -49,7 +49,7 @@ Epictetus doesn't stop at the line. He says to examine the impression with the r
 
 What your boss thinks of you is not in your power. How you prepare for the meeting and how you answer are. For what is not in your power, he says, be ready to reply: it is nothing to me.
 
-In the channel's reading, "nothing to me" means it has no right to decide your inner peace. It doesn't mean ignoring your job or other people. You still go to the meeting, still listen, and still fix anything that really went wrong.
+"Nothing to me" means it has no right to decide your inner peace. It doesn't mean ignoring your job or other people. You still go to the meeting, still listen, and still fix anything that really went wrong.
 
 ## Using the line during the day
 
@@ -68,7 +68,7 @@ At the end of section 1 of Epictetus' Enchiridion. See [Enchiridion 1]({{< relre
 What appears in the mind when we encounter something, along with a feeling and a quick conclusion. Stoics practiced examining impressions before agreeing with them.
 
 **Does "it is nothing to me" mean not caring?**\
-No. In the channel's reading, it means things outside your power don't decide your inner peace; you still do your part.
+No. It means things outside your power don't decide your inner peace; you still do your part.
 
 ## Sources and notes
 

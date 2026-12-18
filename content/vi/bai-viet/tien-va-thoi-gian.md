@@ -47,7 +47,7 @@ Seneca, triết gia Khắc kỷ La Mã sống khoảng từ năm 1 trước Côn
 
 ## Seneca có bảo ta sống ích kỷ không?
 
-Không. Theo cách đọc của kênh, Seneca không bảo bạn đóng cửa với mọi người. Ông bảo bạn để ý: mình đang trao thời gian cho ai, và có phải mình chọn trao không.
+Không. Seneca không bảo bạn đóng cửa với mọi người. Ông bảo bạn để ý: mình đang trao thời gian cho ai, và có phải mình chọn trao không.
 
 Ngồi với một người bạn đang buồn là trao thời gian có chủ đích. Bị cuốn vào một cuộc họp không cần mình, hay một chuỗi video tự phát, là để mất nó. Khác biệt không nằm ở việc trao cho ai, mà ở chỗ mình có chọn hay không.
 

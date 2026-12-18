@@ -9,7 +9,7 @@ format = "Short"
 answer = "Ở cuối đoạn 1 cuốn Sổ tay, Epictetus khuyên với mỗi ấn tượng khó chịu, hãy nói thẳng với nó: \"ngươi chỉ là một ấn tượng, hoàn toàn không phải thứ mà ngươi có vẻ là\". Rồi xét xem việc ấy có trong tay mình không; nếu không, hãy sẵn sàng nói nó không là gì với ta, tức là nó không có quyền quyết định sự bình yên bên trong mình."
 about = ["Epictetus"]
 cites = "Epictetus, Sổ tay (Encheiridion), đoạn 1, bản tiếng Anh của George Long (1877)"
-faq = [["Câu \"ngươi chỉ là một ấn tượng\" nằm ở đâu?", "Ở cuối đoạn 1 cuốn Sổ tay (Encheiridion) của Epictetus. Xem Sổ tay, đoạn 1."], ["\"Ấn tượng\" trong triết học Khắc kỷ là gì?", "Là điều hiện ra trong tâm trí khi ta gặp một sự việc, kèm cảm giác và kết luận chớp nhoáng. Người Khắc kỷ tập xem xét ấn tượng trước khi đồng ý với nó."], ["\"Nó không là gì với ta\" có phải là thờ ơ?", "Không. Theo cách đọc của kênh, nó nghĩa là việc ngoài tầm tay không quyết định sự bình yên bên trong mình; ta vẫn làm phần việc của mình."]]
+faq = [["Câu \"ngươi chỉ là một ấn tượng\" nằm ở đâu?", "Ở cuối đoạn 1 cuốn Sổ tay (Encheiridion) của Epictetus. Xem Sổ tay, đoạn 1."], ["\"Ấn tượng\" trong triết học Khắc kỷ là gì?", "Là điều hiện ra trong tâm trí khi ta gặp một sự việc, kèm cảm giác và kết luận chớp nhoáng. Người Khắc kỷ tập xem xét ấn tượng trước khi đồng ý với nó."], ["\"Nó không là gì với ta\" có phải là thờ ơ?", "Không. Nó nghĩa là việc ngoài tầm tay không quyết định sự bình yên bên trong mình; ta vẫn làm phần việc của mình."]]
 topics = ["Cảm xúc"]
 +++
 
@@ -49,7 +49,7 @@ Epictetus không dừng ở câu nói. Ông bảo đem ấn tượng ra xét b�
 
 Sếp nghĩ gì về bạn không nằm trong tay bạn. Cách bạn chuẩn bị cho cuộc gặp, cách bạn trả lời, thì có. Với phần không trong tay, ông nói hãy sẵn sàng đáp: nó không là gì với ta.
 
-Theo cách đọc của kênh, "không là gì với ta" nghĩa là nó không có quyền quyết định sự bình yên bên trong bạn. Không phải là mặc kệ công việc hay mặc kệ người khác. Bạn vẫn đến gặp sếp, vẫn nghe và sửa nếu có lỗi thật.
+"Không là gì với ta" nghĩa là nó không có quyền quyết định sự bình yên bên trong bạn. Không phải là mặc kệ công việc hay mặc kệ người khác. Bạn vẫn đến gặp sếp, vẫn nghe và sửa nếu có lỗi thật.
 
 ## Cách dùng câu này trong ngày
 
@@ -68,7 +68,7 @@ Rồi mới gõ trả lời. Một câu nói thầm chỉ mất hai giây, nhưn
 Là điều hiện ra trong tâm trí khi ta gặp một sự việc, kèm cảm giác và kết luận chớp nhoáng. Người Khắc kỷ tập xem xét ấn tượng trước khi đồng ý với nó.
 
 **"Nó không là gì với ta" có phải là thờ ơ?**\
-Không. Theo cách đọc của kênh, nó nghĩa là việc ngoài tầm tay không quyết định sự bình yên bên trong mình; ta vẫn làm phần việc của mình.
+Không. Nó nghĩa là việc ngoài tầm tay không quyết định sự bình yên bên trong mình; ta vẫn làm phần việc của mình.
 
 ## Nguồn và ghi chú
 

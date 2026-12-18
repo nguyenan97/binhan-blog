@@ -41,13 +41,13 @@ Từ hôm nay, nhớ ba điều. Một, đợi người kia bình tĩnh rồi h�
 
 Trong cuộc họp, bạn vừa bị sếp nhắc vì gửi nhầm bản báo cáo. Một đồng nghiệp có mặt nhưng không chen vào phân tích, không giảng đạo lý trước cả phòng. Tan họp, người ấy gửi bạn mẫu kiểm tra họ vẫn dùng, kèm một dòng: lần sau rà mục này trước nhé.
 
-Cảnh này là ví dụ của kênh. Nhưng cách người đồng nghiệp ấy hành xử có gốc rất cũ trong triết học Khắc kỷ.
+Cách người đồng nghiệp ấy hành xử có gốc rất cũ trong triết học Khắc kỷ.
 
 ## Lý do thứ nhất: đúng lúc
 
 Lúc bạn còn đang bực, lời khuyên nào cũng nghe như lời trách. Người kia có thể nói đúng, nhưng bạn chỉ nhớ cảm giác bị dạy đời. Đợi một chút để người kia bình tĩnh cũng là một cách tôn trọng.
 
-Seneca có ý tương tự trong Thư 29 gửi Lucilius: đừng nói với một người khi họ chưa sẵn lòng nghe. Theo cách đọc của kênh, điều đó không có nghĩa là mặc kệ nhau. Nó nhắc đừng ép một lời khuyên vào lúc người kia chưa đón nhận được. Đôi khi, hỏi họ cần gì đã là cách mở lời tốt nhất.
+Seneca có ý tương tự trong Thư 29 gửi Lucilius: đừng nói với một người khi họ chưa sẵn lòng nghe. Điều đó không có nghĩa là mặc kệ nhau. Nó nhắc đừng ép một lời khuyên vào lúc người kia chưa đón nhận được. Đôi khi, hỏi họ cần gì đã là cách mở lời tốt nhất.
 
 ## Lý do thứ hai: con cừu của Epictetus
 

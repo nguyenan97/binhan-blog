@@ -37,7 +37,7 @@ This is section five of Epictetus' Handbook.
 
 You send a message. It says Seen. An hour later, still no reply. Your mind starts running: they must be upset, I must have said something wrong, they must not care about me.
 
-This scene is the channel's own illustration, not a historical story. But the mechanism behind it was described by Epictetus almost two thousand years ago.
+The mechanism behind this scene was described by Epictetus almost two thousand years ago.
 
 ## What does Epictetus say in Enchiridion 5?
 
@@ -56,7 +56,7 @@ Next time a small thing pulls you into a spiral, split it into two lines:
 
 The second line is yours, so you can rewrite it: "Maybe they're busy, driving, or planning to answer later." You don't know which version is true, but at least you stop treating the worst one as fact.
 
-This is the channel's application, not a step-by-step instruction from Epictetus. And it doesn't ask you to suffer in silence: if you really need an answer, just follow up normally.
+Epictetus gave no step-by-step method like this, and the exercise doesn't ask you to suffer in silence: if you really need an answer, just follow up normally.
 
 ## Common questions
 

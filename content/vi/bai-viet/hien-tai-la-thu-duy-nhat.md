@@ -33,7 +33,7 @@ Trích Suy tưởng, quyển hai, đoạn mười bốn.
 
 ## Ba nghìn năm hay ba mươi năm
 
-Nếu bạn được sống ba nghìn năm, bạn sẽ mất nhiều hơn người chỉ sống ba mươi năm không? Câu hỏi này là cách kênh mở vào đề, không phải đối thoại lịch sử. Nhưng câu trả lời thì lấy từ Marcus Aurelius, và ông trả lời là không.
+Nếu bạn được sống ba nghìn năm, bạn sẽ mất nhiều hơn người chỉ sống ba mươi năm không? Marcus Aurelius trả lời là không.
 
 ## Marcus Aurelius nói gì ở Suy tưởng 2.14?
 
@@ -45,7 +45,7 @@ Lý do nằm ở hiện tại. Hiện tại là thứ duy nhất có thể bị 
 
 Đây là góc nhìn của Marcus khi nghĩ về cái chết của chính mình, trong cuốn sổ ông viết cho riêng mình. Nó không phải lời nói rằng mọi mất mát đều nhẹ, càng không phải câu để nói với người đang có tang.
 
-Nhưng nó có một mặt rất nhẹ nhõm. Theo cách đọc của kênh: bạn không cần nắm cả đời mình cùng lúc, chỉ cần nắm khoảnh khắc đang có. Những lo âu về mười năm tới, hay tiếc nuối về mười năm trước, đều nằm ngoài thứ duy nhất bạn đang cầm.
+Nhưng nó có một mặt rất nhẹ nhõm. Bạn không cần nắm cả đời mình cùng lúc, chỉ cần nắm khoảnh khắc đang có. Những lo âu về mười năm tới, hay tiếc nuối về mười năm trước, đều nằm ngoài thứ duy nhất bạn đang cầm.
 
 ## Bài tập một phút
 
@@ -55,7 +55,7 @@ Thử ngay sau khi đọc xong:
 2. Để ý một âm thanh bạn đang nghe thấy: tiếng quạt, tiếng xe, tiếng người.
 3. Nghe nó trọn vẹn trong vài hơi thở.
 
-Bài tập này là gợi ý của kênh, không phải lời Marcus. Nó chỉ là cách nhỏ nhất để chạm vào "hiện tại" mà ông nói tới.
+Marcus không viết bài tập nào như vậy. Đây chỉ là cách nhỏ nhất để chạm vào "hiện tại" mà ông nói tới.
 
 ## Câu hỏi thường gặp
 

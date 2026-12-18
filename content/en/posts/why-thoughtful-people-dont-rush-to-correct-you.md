@@ -41,13 +41,13 @@ Remember three things, starting today. One: wait until they're calm, then speak.
 
 In a meeting, your boss has just called you out for sending the wrong version of a report. A colleague is there but doesn't jump in to analyze it or lecture you in front of everyone. After the meeting, they send you the checklist they use, with one line: next time, run through this section first.
 
-The scene is the channel's example. But the way that colleague behaved has deep roots in Stoic philosophy.
+The way that colleague behaved has deep roots in Stoic philosophy.
 
 ## Reason one: timing
 
 While you're still upset, any advice sounds like blame. The other person may be right, but you only remember feeling lectured. Waiting for someone to calm down is itself a form of respect.
 
-Seneca makes a similar point in Letter 29 to Lucilius: don't speak to someone who isn't willing to listen. In the channel's reading, that doesn't mean ignoring each other. It means not forcing advice on someone who can't take it in yet. Sometimes asking what they need is the best way to start.
+Seneca makes a similar point in Letter 29 to Lucilius: don't speak to someone who isn't willing to listen. That doesn't mean ignoring each other. It means not forcing advice on someone who can't take it in yet. Sometimes asking what they need is the best way to start.
 
 ## Reason two: Epictetus' sheep
 

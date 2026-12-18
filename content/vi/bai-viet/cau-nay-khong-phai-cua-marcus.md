@@ -60,8 +60,6 @@ Bạn hẹn một người lúc tám giờ. Tám giờ mười họ mới tới.
 
 Họ có thể xem nhẹ cuộc hẹn. Cũng có thể họ gặp sự cố: kẹt xe, việc nhà, điện thoại hết pin. Hai cách hiểu ấy không tự nhiên đúng như nhau; cũng không tự nhiên sai như nhau. Ta cần hỏi thêm để biết. Nếu một người lần nào cũng trễ và không báo, đó là bằng chứng. Một lần trễ thì chưa.
 
-Ví dụ này là lập luận của kênh, không phải trích dẫn lịch sử.
-
 ## Bài tập tách hai câu
 
 Trước khi phản ứng, thử tách hai câu:

@@ -43,7 +43,7 @@ The dinner is the same: the price of the invitation is flattery and attendance o
 
 ## At work: ask the real price, don't guess
 
-In the channel's reading: every position has its price, but don't guess what someone else gave up. Guessing easily turns into envy or contempt. Get real information before you compare:
+At work: every position has its price, but don't guess what someone else gave up. Guessing easily turns into envy or contempt. Get real information before you compare:
 
 - What responsibilities does the role carry?
 - What are the hours like; is there after-hours work?

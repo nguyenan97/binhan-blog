@@ -57,7 +57,7 @@ Ngay đầu cuốn sách, ở [đoạn 1]({{< relref "/so-tay/doan-01" >}}), Epi
 
 Ghép hai đoạn lại, bức tranh rõ hơn. Điều "chấp nhận" là sự việc đã xảy ra, thứ không ai đổi được nữa. Điều không bao giờ phải buông là phần ứng xử của mình từ đó trở đi.
 
-Theo cách đọc của Bình An: chấp nhận không có nghĩa là bỏ mặc. Điều đã xảy ra là điểm bắt đầu. Từ đó, mình chọn cách ứng xử và việc còn làm được. Người bị sa thải vẫn viết lại hồ sơ, vẫn hỏi lý do, vẫn khiếu nại nếu bị đối xử sai. Cái họ thôi làm là đòi ngày hôm qua diễn ra khác đi.
+Chấp nhận không có nghĩa là bỏ mặc. Điều đã xảy ra là điểm bắt đầu. Từ đó, mình chọn cách ứng xử và việc còn làm được. Người bị sa thải vẫn viết lại hồ sơ, vẫn hỏi lý do, vẫn khiếu nại nếu bị đối xử sai. Cái họ thôi làm là đòi ngày hôm qua diễn ra khác đi.
 
 ## Hai câu hỏi khi gặp chuyện không như ý
 
@@ -68,7 +68,7 @@ Lần tới gặp chuyện không như ý, thử hỏi hai câu:
 
 Câu đầu là phần chấp nhận. Câu sau là phần hành động. Thiếu câu đầu, ta tốn sức chống lại điều đã xong. Thiếu câu sau, chấp nhận mới thật sự thành buông xuôi.
 
-Đây là gợi ý của kênh, không phải lời hứa chữa lành. Với những chuyện quá sức, hãy tìm người để nói chuyện.
+Hai câu hỏi này không phải lời hứa chữa lành. Với những chuyện quá sức, hãy tìm người để nói chuyện.
 
 ## Câu hỏi thường gặp
 

@@ -47,7 +47,7 @@ Dread before a presentation usually falls into the second kind: suffering too so
 
 ## The worry is real, the failure isn't yet
 
-In the channel's reading: the worry you feel now is real, no need to deny it. But the failure scene in your head is not a recording of tomorrow. It's a reconstruction, and you're watching it like a documentary.
+The worry you feel now is real, no need to deny it. But the failure scene in your head is not a recording of tomorrow. It's a reconstruction, and you're watching it like a documentary.
 
 The difference between worrying and preparing is what comes out of it: preparation produces a next step; replaying the worst case just puts you inside it sooner.
 
@@ -58,7 +58,7 @@ The difference between worrying and preparing is what comes out of it: preparati
 3. After that step, note what would make you need to check again.
 4. If there's no new information, let yourself return to tonight.
 
-This exercise is the channel's suggestion based on Letter 13. Seneca didn't write about slides or presentations, but he described the suffering of imagination precisely.
+Seneca didn't write about slides or presentations, but he described the suffering of imagination precisely.
 
 ## Common questions
 

@@ -47,7 +47,7 @@ Bản dịch đầy đủ ở trang [Sổ tay, đoạn 16]({{< relref "/so-tay/d
 
 Điều đoạn văn này làm rõ: nguyên tắc Khắc kỷ là thứ mình dùng cho chính mình. Nó giúp mình không bị nỗi buồn của người khác cuốn theo, để còn đủ vững mà ở bên họ.
 
-Theo cách Bình An áp dụng: đừng lấy triết học để phủ nhận nỗi buồn người khác. "Nghĩ khác đi" là lời khuyên người đang buồn có thể tự tìm ra, khi họ sẵn sàng. Không phải câu mở đầu của người an ủi.
+Vì thế, đừng lấy triết học để phủ nhận nỗi buồn người khác. "Nghĩ khác đi" là lời khuyên người đang buồn có thể tự tìm ra, khi họ sẵn sàng. Không phải câu mở đầu của người an ủi.
 
 ## Một câu hỏi thay cho bài giảng
 
@@ -60,7 +60,7 @@ Rồi để họ có chỗ trả lời, hoặc im lặng.
 - Nếu họ muốn kể, nghe hết trước khi khuyên.
 - Nếu họ cần giúp một việc nhỏ, hỏi rõ việc nào: nấu một bữa, đón con, gọi một cuộc điện thoại.
 
-Câu hỏi này Epictetus không viết ra, đó là cách kênh hay dùng. Còn lời dặn giữ cảm thông thì nằm ở đoạn 16.
+Epictetus không viết câu hỏi này; lời dặn của ông ở đoạn 16 chỉ là giữ cảm thông.
 
 ## Câu hỏi thường gặp
 

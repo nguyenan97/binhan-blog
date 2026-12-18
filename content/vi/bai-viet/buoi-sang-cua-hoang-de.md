@@ -55,7 +55,7 @@ Phần kết của đoạn văn mới là phần ấm áp. Marcus viết rằng 
 2. Chọn trước một cách để vẫn làm việc tốt với họ: một câu trả lời bình tĩnh, một email ngắn gọn, một lời cảm ơn.
 3. Tối về, xem lúc gặp thật mình đã phản ứng thế nào.
 
-Đây là cách kênh áp dụng đoạn văn vào đời thường. Bản thân Marcus không nói về điện thoại, nhưng ông nói rất rõ về việc chuẩn bị tinh thần trước khi bước vào ngày.
+Bản thân Marcus không nói về điện thoại, nhưng ông nói rất rõ về việc chuẩn bị tinh thần trước khi bước vào ngày.
 
 ## Câu hỏi thường gặp
 

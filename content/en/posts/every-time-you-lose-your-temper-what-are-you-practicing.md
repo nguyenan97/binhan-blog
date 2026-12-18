@@ -39,14 +39,14 @@ The sharp point here: anger is not just a feeling that comes and goes. Each time
 
 ## Exercise: seven days of observation
 
-The channel draws a small exercise from this. Don't just count how often you get annoyed. Notice what you do right after.
+A small exercise follows from this. Don't just count how often you get annoyed. Notice what you do right after.
 
 1. For seven days, write down one moment of irritation each day.
 2. Note your reaction: did you shout, walk off, or state a clear request?
 3. Choose one action to practice tomorrow instead. For example, rather than speaking louder, ask about the part you didn't understand.
 4. Write down the times you managed it too, so you know what you are practicing.
 
-Seven days is just the channel's observation window, not a promise that you'll stop getting angry. The goal is to change what you're training: from practicing shouting to practicing asking.
+Seven days is just for observing, not a promise that you'll stop getting angry. The goal is to change what you're training: from practicing shouting to practicing asking.
 
 ## Common questions
 

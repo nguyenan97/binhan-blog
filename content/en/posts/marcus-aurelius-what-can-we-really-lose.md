@@ -29,7 +29,7 @@ Listen to one sound around you. Just a few seconds, to notice you're here. From 
 
 ## Three thousand years or thirty
 
-If you lived three thousand years, would you lose more than someone who lived only thirty? That question is the channel's way in, not a historical dialogue. But the answer comes from Marcus Aurelius, and he says no.
+If you lived three thousand years, would you lose more than someone who lived only thirty? Marcus Aurelius says no.
 
 ## What does Marcus Aurelius say in Meditations 2.14?
 
@@ -41,7 +41,7 @@ The reason is the present. The present is the only thing that can be taken from 
 
 This is how Marcus looked at his own death, in a notebook he wrote for himself. It is not a claim that every loss is light, and certainly not something to say to someone who is grieving.
 
-But it has a very freeing side. In the channel's reading: you don't need to hold your whole life at once, only the moment you have. Worries about the next ten years and regrets about the last ten are both outside the one thing you are holding.
+But it has a very freeing side. You don't need to hold your whole life at once, only the moment you have. Worries about the next ten years and regrets about the last ten are both outside the one thing you are holding.
 
 ## A one-minute exercise
 
@@ -51,7 +51,7 @@ Try it right after reading:
 2. Notice one sound you can hear: a fan, traffic, voices.
 3. Listen to it fully for a few breaths.
 
-This exercise is the channel's suggestion, not Marcus's words. It's just the smallest way to touch the "present" he writes about.
+Marcus wrote no such exercise. It's just the smallest way to touch the "present" he writes about.
 
 ## Common questions
 

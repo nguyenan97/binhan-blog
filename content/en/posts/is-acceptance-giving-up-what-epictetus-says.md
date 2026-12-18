@@ -57,7 +57,7 @@ At the very start of the book, in [section 1]({{< relref "/enchiridion/section-0
 
 Put the two together and the picture is clearer. What you "accept" is the event that has already happened, which no one can change anymore. What you never give up is your own response from there on.
 
-In the channel's reading: acceptance doesn't mean neglect. What happened is the starting point. From there, you choose how to respond and what you can still do. Someone who was laid off still rewrites their résumé, still asks why, still appeals if they were treated unfairly. What they stop doing is demanding that yesterday had gone differently.
+Acceptance doesn't mean neglect. What happened is the starting point. From there, you choose how to respond and what you can still do. Someone who was laid off still rewrites their résumé, still asks why, still appeals if they were treated unfairly. What they stop doing is demanding that yesterday had gone differently.
 
 ## Two questions for when things go wrong
 
@@ -68,7 +68,7 @@ Next time something doesn't go your way, ask two questions:
 
 The first is acceptance. The second is action. Without the first, you spend energy fighting what's already over. Without the second, acceptance really does turn into giving up.
 
-This is the channel's suggestion, not a promise of healing. For things that feel too heavy, find someone to talk to.
+These questions are not a promise of healing. For things that feel too heavy, find someone to talk to.
 
 ## Common questions
 

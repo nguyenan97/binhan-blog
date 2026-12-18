@@ -49,7 +49,7 @@ Lo trước một buổi trình bày thường rơi vào kiểu thứ hai: khổ
 
 ## Lo âu là thật, cảnh thất bại thì chưa
 
-Theo cách đọc của kênh: nỗi lo lúc này là có thật, không cần phủ nhận. Nhưng cảnh thất bại trong đầu chưa phải bản ghi của ngày mai. Nó là một bản dựng, và bạn đang xem nó như phim tài liệu.
+Nỗi lo lúc này là có thật, không cần phủ nhận. Nhưng cảnh thất bại trong đầu chưa phải bản ghi của ngày mai. Nó là một bản dựng, và bạn đang xem nó như phim tài liệu.
 
 Khác biệt giữa lo và chuẩn bị nằm ở kết quả: chuẩn bị tạo ra một bước tiếp theo; còn diễn lại cảnh tệ nhất chỉ bắt mình có mặt trong đó sớm hơn.
 
@@ -60,7 +60,7 @@ Khác biệt giữa lo và chuẩn bị nằm ở kết quả: chuẩn bị tạ
 3. Sau bước ấy, ghi điều gì sẽ khiến bạn cần kiểm tiếp.
 4. Nếu chưa có thông tin mới, cho mình trở lại phần việc tối nay.
 
-Bài tập này là gợi ý của kênh dựa trên Thư 13. Seneca không viết về trình bày hay slide, nhưng nỗi khổ vì tưởng tượng thì ông tả rất trúng.
+Seneca không viết về trình bày hay slide, nhưng nỗi khổ vì tưởng tượng thì ông tả rất trúng.
 
 ## Câu hỏi thường gặp
 

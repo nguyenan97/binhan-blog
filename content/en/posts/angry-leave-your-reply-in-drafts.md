@@ -9,7 +9,7 @@ format = "Short"
 answer = "In Enchiridion 20, Epictetus writes that it isn't the person who reviles you who insults you; it is your opinion that what they did is insulting. So don't be carried away by the first appearance: if you gain time and delay, you will master yourself more easily. Keeping your reply in drafts creates that delay, without meaning you let the insult slide."
 about = ["Epictetus"]
 cites = "Epictetus, Enchiridion 20, translated by George Long (1877)"
-faq = [["Where is the line \"it is your own opinion that has irritated you\"?", "In section 20 of Epictetus' Enchiridion. See Enchiridion 20."], ["Did Epictetus say to put up with every insult?", "No. He advises creating a delay to master yourself. After the delay, you can still say what needs saying."], ["How long should you wait before replying when angry?", "The passage gives no number. The channel's suggestion: wait until you can reread your draft in a normal tone."]]
+faq = [["Where is the line \"it is your own opinion that has irritated you\"?", "In section 20 of Epictetus' Enchiridion. See Enchiridion 20."], ["Did Epictetus say to put up with every insult?", "No. He advises creating a delay to master yourself. After the delay, you can still say what needs saying."], ["How long should you wait before replying when angry?", "The passage gives no number. A simple marker: wait until you can reread your draft in a normal tone."]]
 topics = ["Emotions"]
 +++
 
@@ -39,7 +39,7 @@ Then comes the practical advice: so above all, try not to be carried away by the
 
 ## A pause is not letting it go
 
-To be clear, in the channel's reading: a pause doesn't mean you must let the insult slide. If the other person was wrong, you still have the right to say so. The pause just helps you choose a reply you can stand behind, instead of one your anger chose for you.
+To be clear: a pause doesn't mean you must let the insult slide. If the other person was wrong, you still have the right to say so. The pause just helps you choose a reply you can stand behind, instead of one your anger chose for you.
 
 It's also not a way to punish with silence. If the other person needs to know you got the message, say you received it and when you'll respond.
 
@@ -61,7 +61,7 @@ In section 20 of Epictetus' Enchiridion. See [Enchiridion 20]({{< relref "/enchi
 No. He advises creating a delay to master yourself. After the delay, you can still say what needs saying.
 
 **How long should you wait before replying when angry?**\
-The passage gives no number. The channel's suggestion: wait until you can reread your draft in a normal tone.
+The passage gives no number. A simple marker: wait until you can reread your draft in a normal tone.
 
 ## Sources and notes
 

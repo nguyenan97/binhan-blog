@@ -55,7 +55,7 @@ Expecting difficult people, then, is not preparing for battle. It is more like a
 2. Decide in advance one way to still do right by them: a calm reply, a short email, a thank-you.
 3. In the evening, check how you actually reacted when it happened.
 
-This is the channel's way of applying the passage. Marcus said nothing about phones, but he was very clear about preparing the mind before stepping into the day.
+Marcus said nothing about phones, but he was very clear about preparing the mind before stepping into the day.
 
 ## Common questions
 

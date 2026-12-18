@@ -37,7 +37,7 @@ Câu này nằm ở đoạn năm, cuốn Sổ tay của Epictetus.
 
 Bạn nhắn tin. Hiện chữ đã xem. Một tiếng sau, vẫn chưa có trả lời. Trong đầu bắt đầu chạy: chắc người ta giận, chắc mình lỡ nói sai, chắc người ta coi thường mình.
 
-Cảnh này là tình huống minh họa của kênh, không phải chuyện lịch sử. Nhưng cơ chế phía sau thì Epictetus đã mô tả gần hai nghìn năm trước.
+Cơ chế phía sau cảnh này thì Epictetus đã mô tả gần hai nghìn năm trước.
 
 ## Epictetus nói gì ở đoạn 5 cuốn Sổ tay?
 
@@ -56,7 +56,7 @@ Lần tới, khi một chuyện nhỏ kéo bạn vào vòng suy diễn, hãy tá
 
 Dòng thứ hai là của bạn, nên bạn có quyền viết lại: "Có thể họ đang bận, đang lái xe, hoặc định trả lời sau." Bạn không biết bản nào đúng, nhưng ít nhất bạn không còn coi bản tệ nhất là sự thật.
 
-Đây là cách áp dụng của kênh, không phải lời Epictetus dặn từng bước. Và nó không bảo bạn im lặng chịu đựng: nếu thật sự cần câu trả lời, cứ nhắn hỏi lại một cách bình thường.
+Epictetus không dặn từng bước như vậy, và bài tập này cũng không bảo bạn im lặng chịu đựng: nếu thật sự cần câu trả lời, cứ nhắn hỏi lại một cách bình thường.
 
 ## Câu hỏi thường gặp
 

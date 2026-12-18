@@ -45,7 +45,7 @@ Với bữa tiệc cũng vậy: cái giá của lời mời là tâng bốc và 
 
 ## Đem vào công việc: hỏi giá thật, đừng đoán
 
-Theo cách Bình An áp dụng: vị trí nào cũng có cái giá của nó, nhưng đừng đoán ai đã đánh đổi điều gì. Đoán thì dễ thành ghen tị hoặc coi thường. Hãy hỏi thông tin thật trước khi so sánh:
+Đem vào công việc: vị trí nào cũng có cái giá của nó, nhưng đừng đoán ai đã đánh đổi điều gì. Đoán thì dễ thành ghen tị hoặc coi thường. Hãy hỏi thông tin thật trước khi so sánh:
 
 - Vai trò đó cần trách nhiệm nào?
 - Giờ trực ra sao, có phải xử lý việc gì ngoài giờ?

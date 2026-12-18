@@ -45,7 +45,7 @@ The full text is on the page [Enchiridion 16]({{< relref "/enchiridion/section-1
 
 What the passage makes clear: Stoic principles are for using on yourself. They keep you from being swept away by someone else's grief, so you stay steady enough to be with them.
 
-In the channel's reading: don't use philosophy to deny someone else's sadness. "Think differently" is advice a grieving person may find for themselves, when they're ready. It is not the opening line of someone offering comfort.
+So don't use philosophy to deny someone else's sadness. "Think differently" is advice a grieving person may find for themselves, when they're ready. It is not the opening line of someone offering comfort.
 
 ## A question instead of a lecture
 
@@ -58,7 +58,7 @@ Then leave them room to answer, or to stay quiet.
 - If they want to talk, listen all the way through before advising.
 - If they need help with something small, ask exactly what: cooking a meal, picking up the kids, making a phone call.
 
-Epictetus didn't write this question; it's the channel's own habit. The advice to keep your sympathy is in section 16.
+Epictetus didn't write this question; his advice in section 16 is only to keep your sympathy.
 
 ## Common questions
 

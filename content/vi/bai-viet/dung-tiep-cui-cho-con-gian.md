@@ -45,14 +45,14 @@ Rồi ông áp đúng quy luật ấy vào cơn giận. Nếu không muốn thà
 
 ## Bài tập: quan sát bảy ngày
 
-Từ đó kênh rút ra một bài tập nhỏ. Đừng chỉ đếm số lần thấy bực. Để ý cả việc mình làm ngay sau đó.
+Từ đó có một bài tập nhỏ. Đừng chỉ đếm số lần thấy bực. Để ý cả việc mình làm ngay sau đó.
 
 1. Trong bảy ngày, mỗi ngày ghi lại một lần bực.
 2. Ghi phản ứng của mình: quát, bỏ đi, hay nói được yêu cầu rõ ràng?
 3. Chọn một hành động muốn tập lại vào ngày mai. Ví dụ, thay vì nói to hơn, thử hỏi lại phần mình chưa hiểu.
 4. Ghi cả lần làm được, để biết mình đang tập điều gì.
 
-Bảy ngày chỉ là thời gian quan sát của kênh, không phải lời hứa rằng bạn sẽ hết giận. Mục tiêu là đổi thứ mình đang tập: từ tập quát sang tập hỏi.
+Bảy ngày chỉ là để quan sát, không phải lời hứa rằng bạn sẽ hết giận. Mục tiêu là đổi thứ mình đang tập: từ tập quát sang tập hỏi.
 
 ## Câu hỏi thường gặp
 

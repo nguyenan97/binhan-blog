@@ -45,7 +45,7 @@ Seneca viết rằng thời gian rời khỏi ta theo ba cách:
 - **Bị lén lấy:** thời gian trôi qua những việc nhỏ, ta không để ý.
 - **Tự trôi đi:** ta không làm gì với nó cả.
 
-Ông nói phần đáng xấu hổ nhất là phần mất đi vì cẩu thả. Kênh minh họa điều này bằng một so sánh: ai giật một trăm nghìn trong túi bạn, bạn sẽ đuổi theo; ai lấy mất của bạn một buổi tối, nhiều khi bạn còn không để ý.
+Ông nói phần đáng xấu hổ nhất là phần mất đi vì cẩu thả. Một so sánh đời thường: ai giật một trăm nghìn trong túi bạn, bạn sẽ đuổi theo; ai lấy mất của bạn một buổi tối, nhiều khi bạn còn không để ý.
 
 ## "Phần lớn cái chết đã ở phía sau"
 

@@ -57,7 +57,7 @@ Chi tiết này quan trọng theo hai hướng. Nó cho thấy Seneca không gi�
 
 Seneca khuyên hãy để việc nhớ về người đã mất dần trở thành một kỷ niệm dễ chịu. Nhắc tên họ vẫn nhói, nhưng trong cái nhói ấy cũng có niềm vui, vì từng có họ.
 
-Gợi ý của kênh, không phải lời Seneca: nếu hôm nay bạn đang nhớ một người, thử nói rõ mình nhớ điều gì ở người ấy. Một thói quen, một câu họ hay nói, một bữa ăn chung. Chưa cần ép mình hết khóc để chứng minh đã hiểu triết học.
+Nếu hôm nay bạn đang nhớ một người, thử nói rõ mình nhớ điều gì ở người ấy. Một thói quen, một câu họ hay nói, một bữa ăn chung. Chưa cần ép mình hết khóc để chứng minh đã hiểu triết học.
 
 ## Câu hỏi thường gặp
 

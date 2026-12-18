@@ -9,7 +9,7 @@ format = "Short"
 answer = "Ở đoạn 20 cuốn Sổ tay, Epictetus viết người mắng bạn không tự làm bạn bị xúc phạm; điều làm bạn nóng lên là nhận định của chính bạn. Vì vậy đừng để ấn tượng đầu kéo mình đi: có được thời gian và khoảng chờ, ta dễ làm chủ mình hơn. Giữ câu trả lời ở bản nháp là một cách tạo khoảng chờ ấy, không phải để bỏ qua lời xúc phạm."
 about = ["Epictetus"]
 cites = "Epictetus, Sổ tay (Encheiridion), đoạn 20, bản tiếng Anh của George Long (1877)"
-faq = [["Câu \"chính nhận định của bạn làm bạn giận\" nằm ở đâu?", "Ở đoạn 20 cuốn Sổ tay (Encheiridion) của Epictetus. Xem Sổ tay, đoạn 20."], ["Epictetus có bảo phải nhịn mọi lời xúc phạm không?", "Không. Ông khuyên tạo khoảng chờ để làm chủ mình. Sau khoảng chờ, ta vẫn có thể nói điều cần nói."], ["Nên đợi bao lâu trước khi trả lời tin nhắn lúc đang giận?", "Đoạn văn không nêu con số. Gợi ý của kênh là đợi đến khi đọc lại được bản nháp bằng giọng bình thường."]]
+faq = [["Câu \"chính nhận định của bạn làm bạn giận\" nằm ở đâu?", "Ở đoạn 20 cuốn Sổ tay (Encheiridion) của Epictetus. Xem Sổ tay, đoạn 20."], ["Epictetus có bảo phải nhịn mọi lời xúc phạm không?", "Không. Ông khuyên tạo khoảng chờ để làm chủ mình. Sau khoảng chờ, ta vẫn có thể nói điều cần nói."], ["Nên đợi bao lâu trước khi trả lời tin nhắn lúc đang giận?", "Đoạn văn không nêu con số. Một mốc dễ dùng là đợi đến khi đọc lại được bản nháp bằng giọng bình thường."]]
 topics = ["Cảm xúc"]
 +++
 
@@ -41,7 +41,7 @@ Rồi ông đưa ra lời khuyên thực hành: vì vậy, trước hết đừn
 
 ## Khoảng dừng không phải là bỏ qua
 
-Nói cho rõ, theo cách Bình An áp dụng: khoảng dừng không có nghĩa là phải bỏ qua lời xúc phạm. Nếu người kia sai, bạn vẫn có quyền nói. Khoảng dừng chỉ giúp bạn chọn câu trả lời mình có thể chịu trách nhiệm, thay vì câu mà cơn giận chọn hộ.
+Nói cho rõ: khoảng dừng không có nghĩa là phải bỏ qua lời xúc phạm. Nếu người kia sai, bạn vẫn có quyền nói. Khoảng dừng chỉ giúp bạn chọn câu trả lời mình có thể chịu trách nhiệm, thay vì câu mà cơn giận chọn hộ.
 
 Nó cũng không phải cách trừng phạt bằng im lặng. Nếu người kia cần biết bạn đã nhận tin, cứ báo đã nhận và hẹn lúc phản hồi.
 
@@ -63,7 +63,7 @@ Bạn không cần thắng cuộc cãi nhau ngay lúc này. Bạn cần quyết 
 Không. Ông khuyên tạo khoảng chờ để làm chủ mình. Sau khoảng chờ, ta vẫn có thể nói điều cần nói.
 
 **Nên đợi bao lâu trước khi trả lời tin nhắn lúc đang giận?**\
-Đoạn văn không nêu con số. Gợi ý của kênh là đợi đến khi đọc lại được bản nháp bằng giọng bình thường.
+Đoạn văn không nêu con số. Một mốc dễ dùng là đợi đến khi đọc lại được bản nháp bằng giọng bình thường.
 
 ## Nguồn và ghi chú
 

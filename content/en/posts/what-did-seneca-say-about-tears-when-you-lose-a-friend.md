@@ -53,7 +53,7 @@ That detail matters both ways. It shows Seneca isn't preaching as someone who ne
 
 Seneca advises letting the memory of those we've lost gradually become a pleasant one. Saying their name still stings, but inside the sting there is also joy, because they were part of your life.
 
-The channel's suggestion, not Seneca's words: if you are missing someone today, try saying exactly what you miss about them. A habit, a phrase they used, a meal you shared. You don't need to force yourself to stop crying to prove you've understood philosophy.
+If you are missing someone today, try saying exactly what you miss about them. A habit, a phrase they used, a meal you shared. You don't need to force yourself to stop crying to prove you've understood philosophy.
 
 ## Common questions
 

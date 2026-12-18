@@ -60,8 +60,6 @@ You arrange to meet someone at eight. They arrive at ten past.
 
 They might take the meeting lightly. Or something might have happened: traffic, a family matter, a dead phone. The two readings aren't automatically equally true, nor equally false. You need to ask to find out. If someone is late every time without a word, that is evidence. Once is not.
 
-The example is the channel's own reasoning, not a historical quote.
-
 ## Exercise: split it into two sentences
 
 Before you react, split it in two:

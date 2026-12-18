@@ -37,7 +37,7 @@ From the Handbook, section nine.
 
 Epictetus was born around the 50s AD and died around 135. He had been a slave of Epaphroditus, an official at Nero's court, and he walked with a limp.
 
-Ancient sources disagree about why. Celsus, quoted by Origen in *Against Celsus* (Book 7, chapter 53), says Epictetus' master broke his leg. The Byzantine encyclopedia known as the Suda says he was lame from rheumatism. The channel doesn't pick one, because the evidence isn't enough to choose.
+Ancient sources disagree about why. Celsus, quoted by Origen in *Against Celsus* (Book 7, chapter 53), says Epictetus' master broke his leg. The Byzantine encyclopedia known as the Suda says he was lame from rheumatism. This article doesn't pick one, because the evidence isn't enough to choose.
 
 ## What does Epictetus say in Enchiridion 9?
 
@@ -51,7 +51,7 @@ In the *Discourses* (Book 1, chapter 1) he says the same thing more forcefully: 
 
 Read quickly, section 9 can sound like "pain is all in your head." It doesn't say that. Epictetus doesn't deny the lame leg; he names it as a real impediment. He only separates it from the part that still belongs to him.
 
-In the channel's reading, the line is also not something to throw at people who are in pain, as in "why don't you just get over it." It is for reminding yourself, not for demanding things of others.
+The line is also not something to throw at people who are in pain, as in "why don't you just get over it." It is for reminding yourself, not for demanding things of others.
 
 ## A question for when you hit an obstacle
 

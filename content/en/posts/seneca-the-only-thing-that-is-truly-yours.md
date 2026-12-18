@@ -45,7 +45,7 @@ Seneca writes that time leaves us in three ways:
 - **Stolen:** time drains into small things we don't notice.
 - **Slipping away:** we do nothing with it at all.
 
-He says the most shameful loss is the one that comes from carelessness. The channel illustrates it with a comparison: if someone snatched cash from your pocket, you would chase them; if someone took your whole evening, you might not even notice.
+He says the most shameful loss is the one that comes from carelessness. An everyday comparison: if someone snatched cash from your pocket, you would chase them; if someone took your whole evening, you might not even notice.
 
 ## "Most of death is already behind us"
 

@@ -47,7 +47,7 @@ Seneca, the Roman Stoic philosopher who lived from about 1 BC to AD 65, pointed 
 
 ## Was Seneca telling us to be selfish?
 
-No. In the channel's reading, Seneca isn't telling you to shut people out. He's telling you to notice: who am I giving my time to, and did I choose to give it?
+No. Seneca isn't telling you to shut people out. He's telling you to notice: who am I giving my time to, and did I choose to give it?
 
 Sitting with a friend who is grieving is giving time on purpose. Getting pulled into a meeting that doesn't need you, or a string of autoplay videos, is losing it. The difference isn't who receives it, but whether you chose.
 

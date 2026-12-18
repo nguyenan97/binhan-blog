@@ -37,7 +37,7 @@ Trích cuốn Sổ tay, đoạn chín.
 
 Epictetus sinh khoảng thập niên 50 sau Công nguyên, mất khoảng năm 135. Ông từng là nô lệ của Epaphroditus, một quan chức trong triều Nero, và ông đi khập khiễng.
 
-Các nguồn cổ không thống nhất lý do. Celsus, được Origen dẫn lại trong *Chống Celsus* (quyển 7, chương 53), kể rằng chủ của Epictetus bẻ chân ông. Từ điển Suda thời Byzantine thì ghi ông tàn tật ở chân vì bệnh khớp. Kênh không chọn bản nào, vì bằng chứng không đủ để chọn.
+Các nguồn cổ không thống nhất lý do. Celsus, được Origen dẫn lại trong *Chống Celsus* (quyển 7, chương 53), kể rằng chủ của Epictetus bẻ chân ông. Từ điển Suda thời Byzantine thì ghi ông tàn tật ở chân vì bệnh khớp. Bài này không chọn bản nào, vì bằng chứng không đủ để chọn.
 
 ## Epictetus nói gì ở đoạn 9 cuốn Sổ tay?
 
@@ -51,7 +51,7 @@ Trong *Bài giảng* (quyển 1, bài 1), ông nói cùng ý theo cách mạnh h
 
 Đọc vội, đoạn 9 có thể nghe như "đau là do mình nghĩ". Nó không nói vậy. Epictetus không chối cái chân què; ông gọi đúng tên nó là một trở ngại. Ông chỉ tách nó khỏi phần vẫn còn thuộc về mình.
 
-Theo cách đọc của kênh, câu này cũng không dùng để trách người đang đau, kiểu "sao bạn không vượt qua đi". Nó là thứ để tự nhắc mình, không phải để đòi hỏi người khác.
+Câu này cũng không dùng để trách người đang đau, kiểu "sao bạn không vượt qua đi". Nó là thứ để tự nhắc mình, không phải để đòi hỏi người khác.
 
 ## Câu hỏi khi gặp trở ngại
 
