@@ -4,7 +4,7 @@
     {{ if .Params.format }}{{ partial "margin.html" . }}{{ end }}
     <div class="col">
       <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+      {{ with or .Params.answer .Description }}<p class="lede">{{ . }}</p>{{ end }}
     </div>
   </header>
   {{ if .Params.format }}<div class="row"><div class="col">{{ partial "video.html" . }}</div></div>{{ end }}

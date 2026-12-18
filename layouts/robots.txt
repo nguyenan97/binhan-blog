@@ -1,0 +1,6 @@
+# Mọi bot, kể cả công cụ tìm kiếm AI (OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot,
+# Google-Extended, Bingbot), đều được đọc toàn bộ site.
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}

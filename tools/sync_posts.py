@@ -232,24 +232,64 @@ def render(fields: list[tuple[str, str]], body: list[str], notes: list[str], not
     return "\n\n".join(parts).rstrip() + "\n"
 
 
-def read_article(code: str) -> dict[str, tuple[str, str]]:
-    """lang -> (description, markdown body) from tools/articles/<code>.md; {} if none."""
+HEADER_KEYS = ("description", "answer", "about", "cites")
+FAQ_HEADINGS = ("Câu hỏi thường gặp", "Common questions")
+
+
+def read_article(code: str) -> dict[str, dict]:
+    """lang -> {description, answer, about, cites, body, faq} from tools/articles/<code>.md.
+
+    Each "=== vi" / "=== en" block starts with "key: value" lines (description, answer,
+    about = names joined by ", ", cites), then a blank line, then the markdown body. Questions
+    under the FAQ heading ("**Question?**\\" + answer line) also go to front matter for schema.
+    """
     path = ARTICLES / f"{code}.md"
     if not path.exists():
         return {}
     out = {}
     for block in re.split(r"^=== ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
         lang, _, text = block.partition("\n")
-        m = re.match(r"description: (.+)\n", text)
-        desc = m.group(1).strip() if m else ""
-        out[lang.strip()] = (desc, (text[m.end():] if m else text).strip())
+        meta, _, body = text.lstrip("\n").partition("\n\n")
+        fields = dict(re.findall(r"^(\w+): (.+)$", meta, re.M))
+        if not set(fields) <= set(HEADER_KEYS) or not fields:  # no header: whole text is body
+            fields, body = {}, text
+        faq = []
+        for heading in FAQ_HEADINGS:
+            m = re.search(rf"^## {heading}\n(.*?)(?=^## |\Z)", body, re.M | re.S)
+            if m:
+                faq = [(q.strip(), " ".join(a.split())) for q, a in
+                       re.findall(r"\*\*(.+?)\*\*\\\n(.+?)(?=\n\n|\Z)", m.group(1), re.S)]
+        out[lang.strip()] = {**fields, "body": body.strip(), "faq": faq}
     return out
 
 
-def with_article(body: list[str], article: tuple[str, str] | None, heading: str) -> list[str]:
+def strip_md(text: str) -> str:
+    """Plain text for schema: drop links' targets, shortcodes and emphasis."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    return re.sub(r"[*_`]", "", text)
+
+
+def with_article(body: list[str], article: dict | None, heading: str) -> list[str]:
     if not article:
         return body
-    return [f"## {heading}", *body, article[1]]
+    return [f"## {heading}", *body, article["body"]]
+
+
+def article_fields(article: dict | None) -> list[tuple[str, str]]:
+    if not article:
+        return []
+    fields = []
+    if article.get("answer"):
+        fields.append(("answer", toml_str(article["answer"])))
+    if article.get("about"):
+        names = [n.strip() for n in article["about"].split(",") if n.strip()]
+        fields.append(("about", "[" + ", ".join(toml_str(n) for n in names) + "]"))
+    if article.get("cites"):
+        fields.append(("cites", toml_str(article["cites"])))
+    if article.get("faq"):
+        pairs = ", ".join(f"[{toml_str(strip_md(q))}, {toml_str(strip_md(a))}]" for q, a in article["faq"])
+        fields.append(("faq", f"[{pairs}]"))
+    return fields
 
 
 def build(row: dict, dossier: Path, videos: dict) -> dict:
@@ -282,7 +322,8 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
     art_vi = article.get("vi")
     body = with_article(body, art_vi, "Lời đọc trong video")
     vi_fields = [("title", toml_str(row["title"])),
-                 ("description", toml_str(art_vi[0] if art_vi and art_vi[0] else summary)), *common]
+                 ("description", toml_str((art_vi or {}).get("description") or summary)), *common,
+                 *article_fields(art_vi)]
     if topic:
         vi_fields.append(("topics", f"[{toml_str(topic)}]"))
     result = {
@@ -304,10 +345,13 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
         else:
             body_en, placed_en = [t for _, t in blocks], 0
         art_en = article.get("en")
+        if art_en and art_vi and not art_en.get("about") and art_vi.get("about"):
+            art_en["about"] = art_vi["about"]  # people's names are the same in both languages
         body_en = with_article(body_en, art_en, "The narration")
         if title:
             en_fields = [("title", toml_str(title)),
-                         ("description", toml_str(art_en[0] if art_en and art_en[0] else summary_en)), *common]
+                         ("description", toml_str((art_en or {}).get("description") or summary_en)), *common,
+                         *article_fields(art_en)]
             if topic in TOPIC_EN:
                 en_fields.append(("topics", f"[{toml_str(TOPIC_EN[topic])}]"))
             result["en"] = (OUT_EN / f"{slugify(title)}.md",

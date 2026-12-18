@@ -6,6 +6,10 @@ draft = false
 translationKey = "S13"
 video_code = "S13"
 format = "Short"
+answer = "Vì khi chuyện xảy ra với người khác, ta đứng ngoài và chỉ thấy một món đồ vỡ; khi xảy ra với mình, ta thêm vào một lời phán xét về bản thân. Epictetus, ở đoạn 26 cuốn Sổ tay, khuyên hãy dùng cho chiếc cốc của mình đúng cách nhìn bình thản ta vẫn dành cho chiếc cốc của người hàng xóm."
+about = ["Epictetus"]
+cites = "Epictetus, Sổ tay (Encheiridion), đoạn 26, bản tiếng Anh của George Long (1877)"
+faq = [["Epictetus nói về chiếc cốc vỡ ở đâu?", "Ở đoạn 26 cuốn Sổ tay (Encheiridion). Trang Sổ tay, đoạn 26 có bản dịch đầy đủ và nguyên văn của George Long."], ["Tha thứ cho bản thân có phải là dễ dãi với mình không?", "Không theo nghĩa của đoạn văn này. Món đồ vẫn phải dọn, lỗi vẫn phải sửa. Điều bỏ đi chỉ là lớp tự mắng, thứ không giúp sửa được gì."], ["Có nên dùng cách nghĩ này khi người thân qua đời?", "Đoạn văn có nhắc tới, nhưng video và bài này chỉ áp dụng cho chuyện nhỏ. Với mất mát lớn, hãy cho mình thời gian, và tìm người để chia sẻ."]]
 topics = ["Cảm xúc"]
 +++
 

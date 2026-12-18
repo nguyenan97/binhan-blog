@@ -6,6 +6,10 @@ draft = false
 translationKey = "S13"
 video_code = "S13"
 format = "Short"
+answer = "Because when it happens to someone else we stand outside and see only a broken object; when it happens to us we add a verdict on ourselves. In Enchiridion 26, Epictetus advises bringing to our own cup the same calm view we already give our neighbor's."
+about = ["Epictetus"]
+cites = "Epictetus, Enchiridion 26, translated by George Long (1877)"
+faq = [["Where does Epictetus talk about the broken cup?", "In section 26 of the Enchiridion (Handbook). The page Enchiridion 26 has George Long's full text and a short reading."], ["Isn't forgiving yourself just letting yourself off the hook?", "Not in this passage's sense. The pieces still get swept up and the mistake still gets fixed. What you drop is only the self-scolding, which fixes nothing."], ["Should I use this when someone close to me dies?", "The passage mentions it, but the video and this article apply it only to small things. With a big loss, give yourself time and find someone to talk to."]]
 topics = ["Emotions"]
 +++
 

@@ -6,6 +6,8 @@ timeZone = "Asia/Ho_Chi_Minh"
 removePathAccents = true
 capitalizeListTitles = false
 enableRobotsTXT = true
+# Lastmod (dateModified, sitemap) theo commit git cuối cùng của mỗi file.
+enableGitInfo = true
 # Bài có ngày đăng trong tương lai (video chưa public) không được build.
 buildFuture = false
 buildDrafts = false
@@ -81,6 +83,16 @@ weight = 4
 
 [markup.goldmark.renderer]
 unsafe = false
+
+# llms.txt: bản đồ site dạng văn bản cho công cụ tìm kiếm AI (ChatGPT, Perplexity, Claude...).
+[outputFormats.llms]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+notAlternative = true
+
+[outputs]
+home = ["html", "rss", "llms"]
 
 [sitemap]
 changeFreq = "weekly"

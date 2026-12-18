@@ -1,17 +1,34 @@
+{{- /* JSON-LD for search engines and AI answer engines: who says what, from which source. */ -}}
 {{- $p := .page }}
+{{- $org := dict "@type" "Organization" "name" site.Params.author "url" site.Home.Permalink "sameAs" (slice site.Params.youtube) }}
 {{- $article := dict
   "@context" "https://schema.org"
   "@type" "Article"
   "headline" $p.Title
-  "description" $p.Description
+  "description" (or $p.Params.answer $p.Description)
   "inLanguage" site.Language.Locale
   "datePublished" ($p.Date.Format "2006-01-02T15:04:05-07:00")
   "dateModified" ($p.Lastmod.Format "2006-01-02T15:04:05-07:00")
   "mainEntityOfPage" $p.Permalink
-  "author" (dict "@type" "Organization" "name" site.Params.author "url" site.Params.youtube)
-  "publisher" (dict "@type" "Organization" "name" site.Params.author)
+  "url" $p.Permalink
+  "author" $org
+  "publisher" $org
 }}
 {{- with .img }}{{ $article = merge $article (dict "image" .) }}{{ end }}
+{{- with $p.Params.about }}
+{{- $people := slice }}
+{{- range . }}{{ $x := dict "@type" "Person" "name" . }}{{ with index hugo.Data.people . }}{{ $x = merge $x (dict "sameAs" .) }}{{ end }}{{ $people = $people | append $x }}{{ end }}
+{{- $article = merge $article (dict "about" $people) }}
+{{- end }}
+{{- with $p.Params.cites }}{{ $article = merge $article (dict "citation" .) }}{{ end }}
+{{- with $p.Params.video_code }}
+{{- $code := . }}{{ $based := slice }}
+{{- range where site.RegularPages "Type" "passage" }}{{ if in .Params.videos $code }}{{ $based = $based | append .Permalink }}{{ end }}{{ end }}
+{{- with $based }}{{ $article = merge $article (dict "isBasedOn" .) }}{{ end }}
+{{- end }}
+{{- if eq $p.Type "passage" }}
+{{- $article = merge $article (dict "isPartOf" (dict "@type" "Book" "name" (cond (eq site.Language.Lang "en") "Enchiridion (Handbook) of Epictetus" "Sổ tay (Encheiridion) của Epictetus") "author" (dict "@type" "Person" "name" "Epictetus" "sameAs" (index hugo.Data.people "Epictetus")) "translator" (dict "@type" "Person" "name" "George Long"))) }}
+{{- end }}
 <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
 {{- with .video }}
 {{- $url := cond (eq .format "Short") (printf "https://www.youtube.com/shorts/%s" .id) (printf "https://www.youtube.com/watch?v=%s" .id) }}
@@ -19,7 +36,7 @@
   "@context" "https://schema.org"
   "@type" "VideoObject"
   "name" $p.Title
-  "description" (or $p.Description $p.Title)
+  "description" (or $p.Params.answer $p.Description $p.Title)
   "thumbnailUrl" (slice (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" .id))
   "uploadDate" ($p.Date.Format "2006-01-02T15:04:05-07:00")
   "embedUrl" (printf "https://www.youtube.com/embed/%s" .id)
@@ -27,4 +44,9 @@
   "inLanguage" "vi-VN"
 }}
 <script type="application/ld+json">{{ $v | jsonify | safeJS }}</script>
+{{- end }}
+{{- with $p.Params.faq }}
+{{- $qs := slice }}
+{{- range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" (index . 0) "acceptedAnswer" (dict "@type" "Answer" "text" (index . 1))) }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
 {{- end }}

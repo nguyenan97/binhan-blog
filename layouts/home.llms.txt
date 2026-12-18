@@ -1,0 +1,27 @@
+{{- $en := eq site.Language.Lang "en" -}}
+# {{ site.Title }}
+
+> {{ if $en }}Peace - Stoicism reads Epictetus, Seneca and Marcus Aurelius from the original texts (public-domain English translations such as George Long's 1877 Enchiridion) and applies each passage to small, everyday situations. Every article names the exact passage it is based on and links to the full text. Videos are on YouTube: {{ site.Params.youtube }}{{ else }}Bình An đọc Epictetus, Seneca và Marcus Aurelius từ văn bản gốc (các bản dịch tiếng Anh đã hết thời hạn bảo hộ bản quyền, như bản Sổ tay của George Long năm 1877) rồi áp dụng từng đoạn vào chuyện thường ngày. Mỗi bài ghi rõ đoạn văn gốc và dẫn tới toàn văn. Video trên YouTube: {{ site.Params.youtube }}{{ end }}
+
+{{ if $en }}Notes for citing: quotations come from the translation named on each page. The "slow reading" and exercises are the channel's own interpretation, not the ancient author's words.{{ else }}Lưu ý khi trích dẫn: lời trích lấy từ bản dịch ghi trên từng trang. Phần "Đọc chậm" và bài tập là cách đọc riêng của kênh, không phải lời của tác giả cổ đại.{{ end }}
+
+{{- with site.GetPage (cond $en "/enchiridion" "/so-tay") }}
+
+## {{ .Title }}
+
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- range .Pages.ByWeight }}
+- [{{ .LinkTitle }}]({{ .Permalink }}): {{ .Description }}
+{{- end }}
+{{- end }}
+
+## {{ if $en }}Articles{{ else }}Bài viết{{ end }}
+{{ range where (where site.RegularPages "Type" "ne" "passage") "Params.video_code" "!=" nil }}
+- [{{ .Title }}]({{ .Permalink }}): {{ or .Params.answer .Description }}
+{{- end }}
+{{- with site.Home.AllTranslations }}
+
+## {{ if $en }}Other languages{{ else }}Ngôn ngữ khác{{ end }}
+{{ range . }}{{ if ne .Language.Lang site.Language.Lang }}
+- [{{ .Language.Label }}]({{ .Permalink }}llms.txt){{ end }}{{ end }}
+{{- end }}

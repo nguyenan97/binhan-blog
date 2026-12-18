@@ -134,6 +134,7 @@ def build(n: int, tr: dict, long_en: list[str], videos: list[str]) -> tuple[str,
             ("section_no", n),
             ("weight", n),
             ("videos", videos),
+            ("about", ["Epictetus"]),
         ],
         ["## Bản dịch", ""]
         + [p + "\n" for p in tr["vi"]]
@@ -154,6 +155,7 @@ def build(n: int, tr: dict, long_en: list[str], videos: list[str]) -> tuple[str,
             ("section_no", n),
             ("weight", n),
             ("videos", videos),
+            ("about", ["Epictetus"]),
         ],
         ["## The text", ""]
         + [p + "\n" for p in long_en]
