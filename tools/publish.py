@@ -44,11 +44,22 @@ def stage() -> list[str]:
     now = datetime.now(timezone.utc)
     run(["git", "add", "-A", "data"])
     run(["git", "add", "-u", "content"])  # edits and deletions of tracked pages
+    live_codes = set()
     for path in (BLOG / "content").rglob("*.md"):
         if released(path, now):
             run(["git", "add", str(path.relative_to(BLOG))])
+            m = re.search(r'^video_code = "(\w+)"', path.read_text(encoding="utf-8"), re.M)
+            if m:
+                live_codes.add(m.group(1))
         else:
             run(["git", "rm", "--cached", "-q", "--ignore-unmatch", str(path.relative_to(BLOG))])
+    # Long readings (tools/articles/<code>.md) go public only once their video is out.
+    for path in (TOOLS / "articles").glob("*.md"):
+        rel = str(path.relative_to(BLOG))
+        if path.stem in live_codes:
+            run(["git", "add", rel])
+        else:
+            run(["git", "rm", "--cached", "-q", "--ignore-unmatch", rel])
     return run(["git", "diff", "--cached", "--name-only"]).stdout.split()
 
 
