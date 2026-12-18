@@ -57,6 +57,7 @@ def main() -> int:
     ap.add_argument("--strict", action="store_true")
     args = ap.parse_args()
     problems = 0
+    print(f"== blog publish {datetime.now():%Y-%m-%d %H:%M}", flush=True)
 
     sync = run([sys.executable, "-X", "utf8", str(TOOLS / "sync_posts.py")])
     print("blog: " + (sync.stdout.strip().splitlines() or ["(no output)"])[-1])
