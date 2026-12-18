@@ -1,0 +1,6 @@
+<p class="margin-note">
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ cond (eq site.Language.Lang "en") (.Date.Format "Jan 2, 2006") (.Date.Format "2/1/2006") }}</time>
+  {{ with .Params.format }}<span class="fmt-{{ lower . }}">{{ i18n (lower .) }}</span>{{ end }}
+  <span>{{ i18n "readingTime" .ReadingTime }}</span>
+  {{ range .GetTerms "topics" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+</p>

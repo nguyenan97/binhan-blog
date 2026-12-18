@@ -1,0 +1,30 @@
+{{- $p := .page }}
+{{- $article := dict
+  "@context" "https://schema.org"
+  "@type" "Article"
+  "headline" $p.Title
+  "description" $p.Description
+  "inLanguage" site.Language.Locale
+  "datePublished" ($p.Date.Format "2006-01-02T15:04:05-07:00")
+  "dateModified" ($p.Lastmod.Format "2006-01-02T15:04:05-07:00")
+  "mainEntityOfPage" $p.Permalink
+  "author" (dict "@type" "Organization" "name" site.Params.author "url" site.Params.youtube)
+  "publisher" (dict "@type" "Organization" "name" site.Params.author)
+}}
+{{- with .img }}{{ $article = merge $article (dict "image" .) }}{{ end }}
+<script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+{{- with .video }}
+{{- $url := cond (eq .format "Short") (printf "https://www.youtube.com/shorts/%s" .id) (printf "https://www.youtube.com/watch?v=%s" .id) }}
+{{- $v := dict
+  "@context" "https://schema.org"
+  "@type" "VideoObject"
+  "name" $p.Title
+  "description" (or $p.Description $p.Title)
+  "thumbnailUrl" (slice (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" .id))
+  "uploadDate" ($p.Date.Format "2006-01-02T15:04:05-07:00")
+  "embedUrl" (printf "https://www.youtube.com/embed/%s" .id)
+  "url" $url
+  "inLanguage" "vi-VN"
+}}
+<script type="application/ld+json">{{ $v | jsonify | safeJS }}</script>
+{{- end }}

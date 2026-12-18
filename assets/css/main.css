@@ -1,0 +1,146 @@
+/* Bình An / Peace. A reading edition: limestone page, patina ink, one bronze-verdigris accent.
+   One family (Literata, variable optical size) carries everything; hierarchy comes from size,
+   weight and italic, never from caps or boxes. Notes about each reading sit in the left margin. */
+
+:root {
+  --stone: #e8eae5;
+  --stone-deep: #dde0da;
+  --ink: #1e2422;
+  --ink-soft: #4f5955;
+  --verdigris: #2f6f62;
+  --patina: #a9c4ba;
+  --font: "Literata", "Noto Serif", Cambria, "Times New Roman", serif;
+  --margin: 10.5rem;
+  --gap: 2.75rem;
+  --text: 36rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--stone);
+  color: var(--ink);
+  font: 400 1.1875rem/1.72 var(--font);
+  font-optical-sizing: auto;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--patina); }
+
+a { color: var(--verdigris); text-decoration-thickness: 1px; text-underline-offset: .18em; text-decoration-color: var(--patina); }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid var(--verdigris); outline-offset: 3px; border-radius: 2px; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--ink); color: var(--stone); padding: .4rem .8rem; z-index: 10; }
+
+/* The page grid: a margin column for notes, a text column for reading. */
+main, .masthead, .colophon { width: min(100% - 3rem, calc(var(--margin) + var(--gap) + var(--text) + 4rem)); margin-inline: auto; }
+.row { display: grid; grid-template-columns: var(--margin) minmax(0, var(--text)); column-gap: var(--gap); }
+.col { grid-column: 2; min-width: 0; }
+
+/* Masthead */
+.masthead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.6rem 0; }
+.wordmark { color: var(--ink); text-decoration: none; font-size: 1.35rem; font-weight: 600; font-variation-settings: "opsz" 48; letter-spacing: -.01em; }
+.menu { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; font-size: 1rem; }
+.menu a { color: var(--ink-soft); text-decoration: none; }
+.menu a:hover { color: var(--verdigris); }
+.menu .lang { font-style: italic; }
+
+/* Opening: the one loud thing on the site. */
+.opening { padding-block: clamp(3.5rem, 11vw, 8rem) clamp(3rem, 7vw, 5rem); max-width: 56rem; }
+.opening blockquote { margin: 0; }
+.opening blockquote p {
+  margin: 0;
+  font-size: clamp(2.5rem, 7.4vw, 5.6rem);
+  line-height: 1.04;
+  font-weight: 300;
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.025em;
+  text-indent: -.42em; /* hang the opening quote mark */
+  text-wrap: balance;
+}
+.opening blockquote p::before { content: "\201C"; color: var(--verdigris); }
+.opening blockquote p::after { content: "\201D"; color: var(--verdigris); }
+.opening blockquote footer { margin-top: 1.4rem; font-style: italic; font-size: 1.1rem; }
+.opening blockquote footer a { color: var(--ink-soft); }
+.opening .lede { margin: 2.6rem 0 0; max-width: 34rem; }
+.topic-line { margin: 1rem 0 0; color: var(--ink-soft); font-size: 1rem; }
+
+.lede { color: var(--ink-soft); font-size: 1.22rem; line-height: 1.6; }
+
+/* Index of readings */
+.index { padding-bottom: 3rem; }
+.index > h2 { margin: 0 0 1.5rem; font-size: 1rem; font-weight: 400; font-style: italic; color: var(--ink-soft); }
+.index > h2 .col { border-top: 1px solid var(--ink); padding-top: .9rem; }
+.entry { padding-block: 1.15rem; }
+.entry h2 { margin: 0 0 .35rem; font-size: 1.5rem; line-height: 1.28; font-weight: 500; font-variation-settings: "opsz" 36; letter-spacing: -.005em; text-wrap: balance; }
+.entry h2 a { color: var(--ink); text-decoration: none; }
+.entry h2 a:hover { color: var(--verdigris); }
+.entry p { margin: 0; color: var(--ink-soft); font-size: 1.04rem; line-height: 1.6; }
+
+/* Margin notes: date, length, topic. Italic, small, quiet. */
+.margin-note { grid-column: 1; margin: .45rem 0 0; display: flex; flex-direction: column; align-items: flex-end; text-align: right; gap: .1rem; font-size: .9rem; line-height: 1.45; font-style: italic; color: var(--ink-soft); }
+.margin-note a { color: var(--verdigris); }
+.margin-note .fmt-long { color: var(--ink); font-style: normal; font-weight: 600; }
+
+/* Page titles */
+.page-title { padding-block: clamp(3rem, 8vw, 5.5rem) 2rem; }
+.page-title h1 { margin: 0 0 1.1rem; font-size: clamp(2.1rem, 5vw, 3.3rem); line-height: 1.1; font-weight: 400; font-variation-settings: "opsz" 72; letter-spacing: -.02em; text-wrap: balance; }
+.page-title .lede { margin: 0; }
+.page-title .margin-note { margin-top: 1.25rem; }
+
+/* Video */
+.video { margin: 0 0 2.75rem; }
+.video-poster, .video iframe { position: relative; display: block; width: 100%; border: 0; background: var(--ink); overflow: hidden; }
+.video-long .video-poster, .video-long iframe { aspect-ratio: 16 / 9; }
+.video-short { max-width: 19rem; }
+.video-short .video-poster, .video-short iframe { aspect-ratio: 9 / 16; }
+.video-poster img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .92; }
+.play { position: absolute; left: 50%; top: 50%; width: 4.2rem; height: 4.2rem; margin: -2.1rem 0 0 -2.1rem; border-radius: 50%; background: var(--stone); }
+.play::after { content: ""; position: absolute; left: 1.65rem; top: 1.3rem; border-style: solid; border-width: .8rem 0 .8rem 1.3rem; border-color: transparent transparent transparent var(--verdigris); }
+.video-poster:hover .play { background: #fff; }
+
+/* Reading text */
+.prose { font-size: 1.1875rem; line-height: 1.78; hanging-punctuation: first; }
+.prose p { margin: 0 0 1.15em; }
+.prose h2 { margin: 2.6em 0 .7em; font-size: 1.4rem; line-height: 1.3; font-weight: 600; font-variation-settings: "opsz" 36; }
+.prose ul { padding-left: 1.1em; }
+.prose li { margin-bottom: .45em; }
+.prose a { overflow-wrap: anywhere; }
+/* Sources: last section, set smaller so the reading stays the reading. */
+.prose h2:is(#nguồn-và-ghi-chú, #nguon-va-ghi-chu, #sources-and-notes) { margin-top: 3.2em; padding-top: 1.1em; border-top: 1px solid var(--ink); font-size: 1rem; font-weight: 400; font-style: italic; color: var(--ink-soft); }
+.prose h2:is(#nguồn-và-ghi-chú, #nguon-va-ghi-chu, #sources-and-notes) ~ * { font-size: .95rem; line-height: 1.6; color: var(--ink-soft); }
+
+.ad { margin: 2.5rem 0; min-height: 100px; }
+
+.from-video { margin: 3rem 0 0; padding: 1.1rem 0; border-block: 1px solid var(--stone-deep); color: var(--ink-soft); font-size: 1rem; font-style: italic; }
+.from-video a { font-style: normal; white-space: nowrap; }
+
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2rem 0 4rem; }
+.pager a { color: var(--ink); text-decoration: none; font-size: 1.05rem; line-height: 1.35; }
+.pager a:hover { color: var(--verdigris); }
+.pager span { display: block; margin-bottom: .25rem; font-style: italic; font-size: .9rem; color: var(--ink-soft); }
+.pager [rel="next"] { grid-column: 2; text-align: right; }
+
+/* Colophon */
+.colophon { padding-block: 2rem 3.5rem; border-top: 1px solid var(--stone-deep); color: var(--ink-soft); font-size: .95rem; font-style: italic; }
+.colophon p { margin: .2rem 0; }
+.colophon a { margin-right: 1.1rem; font-style: normal; }
+
+/* Narrow screens: the margin column folds above the text. */
+@media (max-width: 52rem) {
+  .row { grid-template-columns: minmax(0, 1fr); }
+  .col, .margin-note { grid-column: 1; }
+  .margin-note { flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: flex-start; text-align: left; gap: .1rem .9rem; margin: 0 0 .4rem; }
+  .page-title .margin-note { margin: 0 0 .8rem; }
+  .opening blockquote p { text-indent: 0; }
+  .pager { grid-template-columns: 1fr; gap: 1.2rem; }
+  .pager [rel="next"] { grid-column: 1; text-align: left; }
+  .video-short { max-width: 16rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

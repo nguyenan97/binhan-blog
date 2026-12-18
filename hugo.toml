@@ -1,0 +1,78 @@
+# Bình An / Peace blog. Local preview: hugo server (từ thư mục blog/).
+# GitHub Actions tự đặt baseURL khi build; đổi dòng dưới nếu host chỗ khác.
+baseURL = "http://localhost:1313/"
+defaultContentLanguage = "vi"
+timeZone = "Asia/Ho_Chi_Minh"
+removePathAccents = true
+capitalizeListTitles = false
+enableRobotsTXT = true
+# Bài có ngày đăng trong tương lai (video chưa public) không được build.
+buildFuture = false
+buildDrafts = false
+
+[taxonomies]
+topic = "topics"
+
+[params]
+youtube = "https://www.youtube.com/@binhan.khacky"
+# Quảng cáo tắt khi để trống. Điền khi tài khoản AdSense duyệt site này.
+adsenseClient = ""
+adsenseSlot = ""
+
+[languages.vi]
+contentDir = "content/vi"
+label = "Tiếng Việt"
+locale = "vi-VN"
+title = "Bình An"
+weight = 1
+[languages.vi.params]
+brand = "Bình An"
+tagline = "Khắc kỷ, đọc từ nguyên bản"
+author = "Kênh Bình An"
+quote = "Có những thứ nằm trong tay ta, có những thứ không."
+quoteRef = "Epictetus, Sổ tay, đoạn 1"
+quotePath = "bai-viet/hai-cai-gio/"
+[[languages.vi.menus.main]]
+name = "Bài viết"
+pageRef = "/bai-viet"
+weight = 1
+[[languages.vi.menus.main]]
+name = "Chủ đề"
+pageRef = "/topics"
+weight = 2
+[[languages.vi.menus.main]]
+name = "Giới thiệu"
+pageRef = "/gioi-thieu"
+weight = 3
+
+[languages.en]
+contentDir = "content/en"
+label = "English"
+locale = "en-US"
+title = "Peace - Stoicism"
+weight = 2
+[languages.en.params]
+brand = "Peace"
+tagline = "Stoicism, read from the source"
+author = "Peace - Stoicism"
+quote = "Some things are in our hands; some are not."
+quoteRef = "Epictetus, Handbook 1"
+quotePath = "posts/epictetus-what-is-really-in-your-hands/"
+[[languages.en.menus.main]]
+name = "Readings"
+pageRef = "/posts"
+weight = 1
+[[languages.en.menus.main]]
+name = "Topics"
+pageRef = "/topics"
+weight = 2
+[[languages.en.menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 3
+
+[markup.goldmark.renderer]
+unsafe = false
+
+[sitemap]
+changeFreq = "weekly"

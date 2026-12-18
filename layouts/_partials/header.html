@@ -1,0 +1,10 @@
+<header class="masthead">
+  <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ site.Params.brand }}</a>
+  <nav class="menu" aria-label="Menu">
+    {{- range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+    {{- $other := "" }}
+    {{- range .Translations }}{{ $other = .RelPermalink }}{{ end }}
+    {{- if not $other }}{{ range site.Home.Translations }}{{ $other = .RelPermalink }}{{ end }}{{ end }}
+    {{- with $other }}<a class="lang" href="{{ . }}" hreflang="{{ cond (eq site.Language.Lang "en") "vi" "en" }}">{{ i18n "otherLang" }}</a>{{ end }}
+  </nav>
+</header>

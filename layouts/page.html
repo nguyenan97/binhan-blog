@@ -1,0 +1,23 @@
+{{ define "main" }}
+<article class="reading">
+  <header class="row page-title">
+    {{ if .Params.format }}{{ partial "margin.html" . }}{{ end }}
+    <div class="col">
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+    </div>
+  </header>
+  {{ if .Params.format }}<div class="row"><div class="col">{{ partial "video.html" . }}</div></div>{{ end }}
+  <div class="row"><div class="col prose">{{ .Content }}</div></div>
+  {{ if .Params.format }}
+  <div class="row"><div class="col">
+    {{ partial "ad.html" . }}
+    <p class="from-video">{{ i18n "fromVideo" }} <a href="{{ site.Params.youtube }}" rel="noopener">{{ i18n "watch" }}</a></p>
+    <nav class="pager">
+      {{ with .PrevInSection }}<a href="{{ .RelPermalink }}" rel="prev"><span>{{ i18n "prev" }}</span>{{ .Title }}</a>{{ end }}
+      {{ with .NextInSection }}<a href="{{ .RelPermalink }}" rel="next"><span>{{ i18n "next" }}</span>{{ .Title }}</a>{{ end }}
+    </nav>
+  </div></div>
+  {{ end }}
+</article>
+{{ end }}

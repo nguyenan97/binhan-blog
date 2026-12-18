@@ -1,0 +1,11 @@
+{{ define "main" }}
+<header class="row page-title"><div class="col"><h1>{{ .Title }}</h1><p class="lede">{{ i18n "topicsLede" }}</p></div></header>
+<section class="index">
+  {{ range .Pages.ByTitle }}
+  <article class="entry row">
+    <p class="margin-note"><span>{{ len .Pages }} {{ cond (eq site.Language.Lang "en") "posts" "bài" }}</span></p>
+    <div class="col"><h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2></div>
+  </article>
+  {{ end }}
+</section>
+{{ end }}

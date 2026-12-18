@@ -1,0 +1,22 @@
+{{- with index hugo.Data.videos (.Params.video_code | default "") }}
+{{- $short := eq .format "Short" }}
+<figure class="video {{ cond $short "video-short" "video-long" }}">
+  <a class="video-poster" href="{{ cond $short (printf "https://www.youtube.com/shorts/%s" .id) (printf "https://www.youtube.com/watch?v=%s" .id) }}" data-id="{{ .id }}" aria-label="{{ i18n "playVideo" }}: {{ $.Title }}">
+    <img src="https://i.ytimg.com/vi/{{ .id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+    <span class="play" aria-hidden="true"></span>
+  </a>
+</figure>
+<script>
+document.querySelectorAll('.video-poster').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.id + '?autoplay=1&rel=0';
+    f.title = a.getAttribute('aria-label');
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    a.replaceWith(f);
+  });
+});
+</script>
+{{- end }}

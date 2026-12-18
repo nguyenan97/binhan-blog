@@ -1,0 +1,7 @@
+<article class="entry row">
+  {{ partial "margin.html" . }}
+  <div class="col">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  </div>
+</article>

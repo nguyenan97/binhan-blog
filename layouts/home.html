@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="opening">
+  <blockquote>
+    <p>{{ site.Params.quote }}</p>
+    <footer><a href="{{ site.Params.quotePath | relLangURL }}">{{ site.Params.quoteRef }}</a></footer>
+  </blockquote>
+  <p class="lede">{{ .Description }}</p>
+  {{ with site.GetPage "/topics" }}
+  <p class="topic-line">{{ i18n "byTopic" }}
+    {{- range $i, $t := .Pages.ByTitle }}{{ if $i }},{{ end }} <a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}.</p>
+  {{ end }}
+</section>
+<section class="index" aria-labelledby="latest">
+  <h2 id="latest" class="row"><span class="col">{{ i18n "latest" }}</span></h2>
+  {{ range (where site.RegularPages "Params.video_code" "!=" nil).ByDate.Reverse }}{{ partial "entry.html" . }}{{ end }}
+</section>
+{{ end }}
