@@ -126,6 +126,20 @@ main, .masthead, .colophon { width: min(100% - 3rem, calc(var(--margin) + var(--
 .pager span { display: block; margin-bottom: .25rem; font-style: italic; font-size: .9rem; color: var(--ink-soft); }
 .pager [rel="next"] { grid-column: 2; text-align: right; }
 
+/* Handbook sections: the section number stands in the margin, as in a printed edition. */
+.section-mark .numeral { display: block; font-size: 3.4rem; line-height: 1; font-style: normal; font-weight: 300; font-variation-settings: "opsz" 72; color: var(--verdigris); font-variant-numeric: lining-nums; }
+.page-title .section-mark { margin-top: .2rem; }
+.passages .section-mark .numeral { font-size: 2.2rem; }
+.prose blockquote { margin: 0 0 1.2em; padding-left: 1.15rem; border-left: 2px solid var(--patina); color: var(--ink-soft); font-size: 1.04rem; line-height: 1.7; }
+.prose blockquote p { margin: 0 0 .9em; }
+.read-in { margin-top: 3rem; padding-top: 1.1rem; border-top: 1px solid var(--ink); }
+.read-in h2 { margin: 0 0 .7rem; font-size: 1rem; font-weight: 400; font-style: italic; color: var(--ink-soft); }
+.read-in ul { margin: 0; padding: 0; list-style: none; }
+.read-in li { margin-bottom: .55rem; line-height: 1.4; }
+.read-in li span { font-size: .9rem; font-style: italic; color: var(--ink-soft); }
+.source-text { margin: 2.5rem 0 0; font-size: 1rem; font-style: italic; color: var(--ink-soft); }
+.source-text a { font-style: normal; }
+
 /* Colophon */
 .colophon { padding-block: 2rem 3.5rem; border-top: 1px solid var(--stone-deep); color: var(--ink-soft); font-size: .95rem; font-style: italic; }
 .colophon p { margin: .2rem 0; }
@@ -141,6 +155,7 @@ main, .masthead, .colophon { width: min(100% - 3rem, calc(var(--margin) + var(--
   .pager { grid-template-columns: 1fr; gap: 1.2rem; }
   .pager [rel="next"] { grid-column: 1; text-align: left; }
   .video-short { max-width: 16rem; }
+  .section-mark .numeral { display: inline; font-size: 1.6rem; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

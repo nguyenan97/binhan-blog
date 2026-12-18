@@ -37,13 +37,17 @@ name = "Bài viết"
 pageRef = "/bai-viet"
 weight = 1
 [[languages.vi.menus.main]]
+name = "Sổ tay"
+pageRef = "/so-tay"
+weight = 2
+[[languages.vi.menus.main]]
 name = "Chủ đề"
 pageRef = "/topics"
-weight = 2
+weight = 3
 [[languages.vi.menus.main]]
 name = "Giới thiệu"
 pageRef = "/gioi-thieu"
-weight = 3
+weight = 4
 
 [languages.en]
 contentDir = "content/en"
@@ -63,13 +67,17 @@ name = "Readings"
 pageRef = "/posts"
 weight = 1
 [[languages.en.menus.main]]
+name = "Enchiridion"
+pageRef = "/enchiridion"
+weight = 2
+[[languages.en.menus.main]]
 name = "Topics"
 pageRef = "/topics"
-weight = 2
+weight = 3
 [[languages.en.menus.main]]
 name = "About"
 pageRef = "/about"
-weight = 3
+weight = 4
 
 [markup.goldmark.renderer]
 unsafe = false

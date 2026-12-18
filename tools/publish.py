@@ -6,8 +6,9 @@ unless --strict is given.
 
 Steps:
   1. tools/sync_posts.py   posts from the dossiers (both languages)
-  2. tools/fetch_videos.py YouTube IDs from the channel RSS (network; skipped on error)
-  3. if blog/ is a git repo with a remote: commit data/ and the posts whose video posting
+  2. tools/sync_passages.py one page per Handbook section, linked to the videos that read it
+  3. tools/fetch_videos.py YouTube IDs from the channel RSS (network; skipped on error)
+  4. if blog/ is a git repo with a remote: commit data/ and the posts whose video posting
      time has passed, then push. Posts dated in the future stay local (untracked), so the
      public repo never shows a script before its video is out; a later run pushes them.
 
@@ -67,6 +68,15 @@ def main() -> int:
     if sync.returncode:
         problems += 1
         print("WARN blog: sync_posts báo lỗi, xem dòng SKIP/WARN ở trên")
+
+    passages = run([sys.executable, "-X", "utf8", str(TOOLS / "sync_passages.py")])
+    print("blog: " + (passages.stdout.strip().splitlines() or ["(no output)"])[-1])
+    for line in passages.stdout.splitlines():
+        if line.startswith(("untranslated", "EM DASH", "STALE")):
+            print("blog: " + line)
+    if passages.returncode:
+        problems += 1
+        print("WARN blog: sync_passages báo lỗi")
 
     fetch = run([sys.executable, "-X", "utf8", str(TOOLS / "fetch_videos.py")])
     if fetch.returncode:

@@ -9,6 +9,9 @@
   <p class="topic-line">{{ i18n "byTopic" }}
     {{- range $i, $t := .Pages.ByTitle }}{{ if $i }},{{ end }} <a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}.</p>
   {{ end }}
+  {{ with site.GetPage (cond (eq site.Language.Lang "en") "/enchiridion" "/so-tay") }}
+  <p class="topic-line">{{ i18n "handbookLine" }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>.</p>
+  {{ end }}
 </section>
 <section class="index" aria-labelledby="latest">
   <h2 id="latest" class="row"><span class="col">{{ i18n "latest" }}</span></h2>

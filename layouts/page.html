@@ -11,6 +11,7 @@
   <div class="row"><div class="col prose">{{ .Content }}</div></div>
   {{ if .Params.format }}
   <div class="row"><div class="col">
+    {{ partial "passages.html" . }}
     {{ partial "ad.html" . }}
     <p class="from-video">{{ i18n "fromVideo" }} <a href="{{ site.Params.youtube }}" rel="noopener">{{ i18n "watch" }}</a></p>
     <nav class="pager">

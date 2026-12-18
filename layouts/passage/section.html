@@ -1,0 +1,15 @@
+{{ define "main" }}
+<header class="row page-title"><div class="col"><h1>{{ .Title }}</h1></div></header>
+<div class="row"><div class="col prose">{{ .Content }}</div></div>
+<section class="index passages">
+  {{- range .Pages.ByWeight }}
+  <article class="entry row">
+    <p class="margin-note section-mark"><span class="numeral">{{ .Params.section_no }}</span></p>
+    <div class="col">
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+    </div>
+  </article>
+  {{- end }}
+</section>
+{{ end }}

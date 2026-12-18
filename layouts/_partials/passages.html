@@ -1,0 +1,8 @@
+{{- /* Handbook sections this video reads, from the passage pages' `videos` front matter. */ -}}
+{{- $code := .Params.video_code }}
+{{- $ps := slice }}
+{{- range where site.RegularPages "Type" "passage" }}{{ if in .Params.videos $code }}{{ $ps = $ps | append . }}{{ end }}{{ end }}
+{{- with $ps }}
+<p class="source-text">{{ i18n "sourceText" }}
+{{- range $i, $p := sort . "Params.section_no" }}{{ if $i }};{{ end }} <a href="{{ $p.RelPermalink }}">{{ i18n "sectionN" $p.Params.section_no }}: {{ $p.LinkTitle }}</a>{{ end }}</p>
+{{- end }}
