@@ -172,7 +172,7 @@ translationKey = "ench"
 
 Sổ tay (Encheiridion) là cuốn sách mỏng do Arrian, học trò của Epictetus, ghi lại những lời dạy cốt lõi của thầy, gồm 52 đoạn ngắn. Ở đây mỗi đoạn có bản dịch tiếng Việt đầy đủ, dịch theo ngữ cảnh từ bản tiếng Anh của George Long (1877), một bản dịch đã hết thời hạn bảo hộ bản quyền. Kèm theo là vài dòng đọc chậm và những video của kênh dùng đến đoạn đó.
 
-Đã dịch {done} trên 52 đoạn. Các đoạn còn lại được dịch dần, theo những video mới.
+{progress}
 """
 
 INDEX_EN = """+++
@@ -184,7 +184,7 @@ translationKey = "ench"
 
 The Enchiridion, or Handbook, is the short manual in which Arrian collected the core teaching of his teacher Epictetus, in 52 brief sections. Each page here gives a section in George Long's 1877 translation, a few lines on what it says and how it applies today, and the videos that read it slowly.
 
-{done} of 52 sections so far. More are added as new videos come out.
+{progress}
 """
 
 
@@ -205,8 +205,13 @@ def main() -> int:
         vi_name, vi, en_name, en = build(n, translations[n], long_en[n], used.get(n, []))
         files[OUT_VI / vi_name] = vi
         files[OUT_EN / en_name] = en
-    files[OUT_VI / "_index.md"] = INDEX_VI.replace("{done}", str(len(translations)))
-    files[OUT_EN / "_index.md"] = INDEX_EN.replace("{done}", str(len(translations)))
+    done = len(translations)
+    vi_progress = ("Đủ cả 52 đoạn. Mỗi trang có bản dịch, nguyên văn George Long, và video của kênh nếu đoạn ấy đã được đọc trong video."
+                   if done == 52 else f"Đã dịch {done} trên 52 đoạn. Các đoạn còn lại được dịch dần.")
+    en_progress = ("All 52 sections. Each page has the text, a short reading, and the videos that discuss it, where there are any."
+                   if done == 52 else f"{done} of 52 sections so far. More are being added.")
+    files[OUT_VI / "_index.md"] = INDEX_VI.replace("{progress}", vi_progress)
+    files[OUT_EN / "_index.md"] = INDEX_EN.replace("{progress}", en_progress)
 
     for path, text in files.items():
         if "\u2014" in text:
