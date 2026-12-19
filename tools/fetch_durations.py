@@ -30,7 +30,7 @@ def main() -> int:
                 videos[code]["duration"] = dur
                 filled.append(f"{code}={dur}s")
     if filled:
-        VIDEOS.write_text(json.dumps(videos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        VIDEOS.write_text(json.dumps(videos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"durations: filled {len(filled)} {' '.join(filled)}; failed {len(failed)} {' '.join(failed)}; missing before {len(todo)}")
     return 0
 
