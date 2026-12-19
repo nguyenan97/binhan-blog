@@ -17,6 +17,7 @@ Usage (any folder):  python tools/publish.py [--no-push] [--strict]
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import subprocess
 from datetime import datetime, timezone
@@ -94,6 +95,12 @@ def main() -> int:
         print("WARN blog: không đọc được RSS kênh, giữ ID video cũ")
     else:
         print("blog: " + (fetch.stdout.strip().splitlines() or ["(no output)"])[-1])
+
+    # Thời lượng video cho VideoObject.duration: cần yt-dlp (venv research), không có thì bỏ qua.
+    ytpy = Path(os.environ.get("BINHAN_YTDLP_PY", r"D:/Projects/nguyenan97/.venv-ytresearch/Scripts/python.exe"))
+    if ytpy.exists():
+        dur = run([str(ytpy), "-X", "utf8", str(TOOLS / "fetch_durations.py")])
+        print("blog: " + ((dur.stdout.strip().splitlines() or ["(no output)"])[-1] if not dur.returncode else "WARN không lấy được thời lượng video"))
 
     if args.no_push:
         return 1 if problems and args.strict else 0

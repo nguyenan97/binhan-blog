@@ -44,6 +44,10 @@
   "url" $url
   "inLanguage" "vi-VN"
 }}
+{{- with .duration }}
+{{- $d := int . }}{{ $h := div $d 3600 }}{{ $m := div (mod $d 3600) 60 }}{{ $s := mod $d 60 }}
+{{- $v = merge $v (dict "duration" (printf "PT%s%dM%dS" (cond (gt $h 0) (printf "%dH" $h) "") $m $s)) }}
+{{- end }}
 <script type="application/ld+json">{{ $v | jsonify | safeJS }}</script>
 {{- end }}
 {{- with $p.Params.faq }}

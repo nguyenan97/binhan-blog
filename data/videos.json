@@ -1,98 +1,122 @@
 {
  "L1": {
   "id": "bLGNCL6qtWc",
-  "format": "Long"
+  "format": "Long",
+  "duration": 633
  },
  "L2": {
   "id": "XVGjVruMepM",
-  "format": "Long"
+  "format": "Long",
+  "duration": 603
  },
  "L3": {
   "id": "Q1mcN0740XM",
-  "format": "Long"
+  "format": "Long",
+  "duration": 563
  },
  "S1": {
   "id": "-QN8BMSJXPo",
-  "format": "Short"
+  "format": "Short",
+  "duration": 42
  },
  "S2": {
   "id": "nees0WESbCs",
-  "format": "Short"
+  "format": "Short",
+  "duration": 42
  },
  "S3": {
   "id": "qSX7vzTnJB0",
-  "format": "Short"
+  "format": "Short",
+  "duration": 41
  },
  "S4": {
   "id": "-cKeqoctChU",
-  "format": "Short"
+  "format": "Short",
+  "duration": 45
  },
  "S5": {
   "id": "37ZSk_ESc7c",
-  "format": "Short"
+  "format": "Short",
+  "duration": 42
  },
  "S6": {
   "id": "gJgNPgBSgnA",
-  "format": "Short"
+  "format": "Short",
+  "duration": 38
  },
  "S7": {
   "id": "MPAcH4d-bIU",
-  "format": "Short"
+  "format": "Short",
+  "duration": 44
  },
  "S8": {
   "id": "B6Cq4vMZDgo",
-  "format": "Short"
+  "format": "Short",
+  "duration": 37
  },
  "S9": {
   "id": "H6LV33_yTUg",
-  "format": "Short"
+  "format": "Short",
+  "duration": 37
  },
  "S10": {
   "id": "AFpYkH_9FpU",
-  "format": "Short"
+  "format": "Short",
+  "duration": 46
  },
  "S11": {
   "id": "jWd9VhmwY24",
-  "format": "Short"
+  "format": "Short",
+  "duration": 41
  },
  "S12": {
   "id": "Hb5DcKzkg8A",
-  "format": "Short"
+  "format": "Short",
+  "duration": 43
  },
  "S13": {
   "id": "_75ryVzRM2I",
-  "format": "Short"
+  "format": "Short",
+  "duration": 44
  },
  "S14": {
   "id": "P-6A0_vVzyI",
-  "format": "Short"
+  "format": "Short",
+  "duration": 56
  },
  "S15": {
   "id": "pUtm8V0lWZA",
-  "format": "Short"
+  "format": "Short",
+  "duration": 48
  },
  "S16": {
   "id": "PazA6tPYhUE",
-  "format": "Short"
+  "format": "Short",
+  "duration": 51
  },
  "S17": {
   "id": "wFKNMSxDQao",
-  "format": "Short"
+  "format": "Short",
+  "duration": 49
  },
  "S18": {
   "id": "F8APv2Zqty8",
-  "format": "Short"
+  "format": "Short",
+  "duration": 43
  },
  "S19": {
   "id": "C_OVeZ14W8w",
-  "format": "Short"
+  "format": "Short",
+  "duration": 49
  },
  "S20": {
   "id": "UzEEIEP5LFE",
-  "format": "Short"
+  "format": "Short",
+  "duration": 45
  },
  "S21": {
   "id": "1cPLJbZPwCo",
-  "format": "Short"
+  "format": "Short",
+  "duration": 119
  }
 }
