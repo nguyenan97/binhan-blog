@@ -2,7 +2,7 @@
 {{- $short := eq .format "Short" }}
 <figure class="video {{ cond $short "video-short" "video-long" }}">
   <a class="video-poster" href="{{ cond $short (printf "https://www.youtube.com/shorts/%s" .id) (printf "https://www.youtube.com/watch?v=%s" .id) }}" data-id="{{ .id }}" aria-label="{{ i18n "playVideo" }}: {{ $.Title }}">
-    <img src="https://i.ytimg.com/vi/{{ .id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+    <img src="https://i.ytimg.com/vi/{{ .id }}/hqdefault.jpg" alt="" fetchpriority="high" decoding="async" width="480" height="360">
     <span class="play" aria-hidden="true"></span>
   </a>
 </figure>

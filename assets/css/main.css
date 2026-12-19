@@ -9,7 +9,7 @@
   --ink-soft: #4f5955;
   --verdigris: #2f6f62;
   --patina: #a9c4ba;
-  --font: "Literata", "Noto Serif", Cambria, "Times New Roman", serif;
+  --font: "Literata", "Literata Fallback", "Noto Serif", Cambria, "Times New Roman", serif;
   --margin: 10.5rem;
   --gap: 2.75rem;
   --text: 36rem;
@@ -85,7 +85,7 @@ main, .masthead, .colophon { width: min(100% - 3rem, calc(var(--margin) + var(--
 
 /* Margin notes: date, length, topic. Italic, small, quiet. */
 .margin-note { grid-column: 1; margin: .45rem 0 0; display: flex; flex-direction: column; align-items: flex-end; text-align: right; gap: .1rem; font-size: .9rem; line-height: 1.45; font-style: italic; color: var(--ink-soft); }
-.margin-note a { color: var(--verdigris); }
+.margin-note a { color: var(--verdigris); display: inline-block; min-height: 24px; padding-block: 2px; }
 .margin-note .fmt-long { color: var(--ink); font-style: normal; font-weight: 600; }
 
 /* Page titles */

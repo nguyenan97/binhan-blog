@@ -1,5 +1,5 @@
 {{- /* Trang chủ: WebSite + Organization (kênh YouTube). Trang khác: BreadcrumbList. */ -}}
-{{- $org := dict "@type" "Organization" "@id" (print site.Home.Permalink "#org") "name" site.Params.author "url" site.Home.Permalink "logo" ("og.jpg" | absURL) "sameAs" (slice site.Params.youtube) }}
+{{- $org := dict "@type" "Organization" "@id" (print site.Home.Permalink "#org") "name" site.Params.author "url" site.Home.Permalink "logo" ("icon-512.png" | absURL) "sameAs" (slice site.Params.youtube) }}
 {{- if .IsHome }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice (dict "@type" "WebSite" "@id" (print site.Home.Permalink "#site") "name" site.Title "url" site.Home.Permalink "description" .Description "inLanguage" site.Language.Locale "publisher" (dict "@id" (print site.Home.Permalink "#org"))) $org) | jsonify | safeJS }}</script>
 {{- else }}

@@ -1,0 +1,6 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $text := .Text -}}
+{{- if and $u.Host (eq (.Text | plainify | htmlUnescape) .Destination) -}}
+  {{- $text = replace $u.Host "www." "" -}}
+{{- end -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $u.Host }} rel="noopener"{{ end }}>{{ $text | safeHTML }}</a>

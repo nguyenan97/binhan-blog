@@ -1,6 +1,7 @@
 {{- /* JSON-LD for search engines and AI answer engines: who says what, from which source. */ -}}
 {{- $p := .page }}
-{{- $org := dict "@type" "Organization" "name" site.Params.author "url" site.Home.Permalink "sameAs" (slice site.Params.youtube) }}
+{{- $about := site.GetPage (cond (eq site.Language.Lang "en") "/about" "/gioi-thieu") }}
+{{- $org := dict "@type" "Organization" "@id" (print site.Home.Permalink "#org") "name" site.Params.author "url" (cond (ne $about nil) $about.Permalink site.Home.Permalink) "logo" ("icon-512.png" | absURL) "sameAs" (slice site.Params.youtube) }}
 {{- $article := dict
   "@context" "https://schema.org"
   "@type" "Article"
