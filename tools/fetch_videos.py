@@ -21,7 +21,7 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 
 BLOG = Path(__file__).resolve().parents[1]
@@ -89,16 +89,15 @@ def main() -> int:
     known_ids = {v.get("id") for v in videos.values()}
     formats = {code: fmt for code, fmt in titles.values()}
     code_of = {v.get("id"): c for c, v in videos.items()}
-    now = datetime.now(timezone.utc)
     for vid, title, published in feed:
         if vid in known_ids:
             code = code_of[vid]
             planned = dates.get(code)
-            if published and planned and published <= now < planned and not videos[code].get("published"):
-                # Public before its planned time (the feed lists public videos only): release the post too.
+            if published and planned and not videos[code].get("published") and abs((published - planned).total_seconds()) > 3600:
+                # Went public off schedule (the feed lists public videos only): the post takes the real date.
                 videos[code]["published"] = published.astimezone(planned.tzinfo).isoformat(timespec="seconds")
                 added += 1
-                print(f"{code:>4} public early: {videos[code]['published']}")
+                print(f"{code:>4} off schedule: {videos[code]['published']}")
             continue
         key = norm(title)
         hit = titles.get(key)
@@ -117,6 +116,10 @@ def main() -> int:
         code, fmt = hit
         if videos.get(code, {}).get("id") != vid:
             videos[code] = {"id": vid, "format": fmt}
+            planned = dates.get(code)
+            if published and planned and abs((published - planned).total_seconds()) > 3600:
+                videos[code]["published"] = published.astimezone(planned.tzinfo).isoformat(timespec="seconds")
+                print(f"{code:>4} off schedule: {videos[code]['published']}")
             added += 1
             print(f"{code:>4} -> {vid}  {title}")
     VIDEOS.parent.mkdir(parents=True, exist_ok=True)

@@ -316,8 +316,8 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
         body, placed = paragraphs, 0
     draft = "chưa upload" in row["status"] and not video.get("id")
     slug = re.sub(r"^[sl]\d+-", "", dossier.name)
-    # Released earlier than planned (seen in the public feed by fetch_videos.py): the post follows the video.
-    date = min(row["date"], video.get("published") or row["date"])
+    # Released earlier or later than planned (seen in the public feed by fetch_videos.py): the post follows the video.
+    date = video.get("published") or row["date"]
     common = [
         ("date", date),
         ("draft", "true" if draft else "false"),

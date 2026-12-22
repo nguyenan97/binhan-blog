@@ -8,24 +8,28 @@ Steps:
   1. tools/sync_posts.py   posts from the dossiers (both languages)
   2. tools/sync_passages.py one page per Handbook section, linked to the videos that read it
   3. tools/fetch_videos.py YouTube IDs from the channel RSS (network; skipped on error)
-  4. if blog/ is a git repo with a remote: commit data/ and the posts whose video posting
-     time has passed, then push. Posts dated in the future stay local (untracked), so the
-     public repo never shows a script before its video is out; a later run pushes them.
+  4. if blog/ is a git repo with a remote: commit data/ and the posts whose video is public on
+     YouTube, then push. Other posts stay local (untracked) or are taken down, so the public
+     repo never shows a script before its video is out; a later run pushes them. A video past
+     its planned time and still not public is printed as "TRỄ LỊCH".
 
 Usage (any folder):  python tools/publish.py [--no-push] [--strict]
 """
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import subprocess
-from datetime import datetime, timezone
 import sys
+import tempfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 BLOG = Path(__file__).resolve().parents[1]
 TOOLS = BLOG / "tools"
+CHANNEL = "https://www.youtube.com/@binhan.khacky"
 
 
 def run(cmd: list[str], **kw) -> subprocess.CompletedProcess:
@@ -33,21 +37,58 @@ def run(cmd: list[str], **kw) -> subprocess.CompletedProcess:
                           capture_output=True, **kw)
 
 
-def released(path: Path, now: datetime) -> bool:
-    """True for non-post pages and for posts whose date has passed."""
+def post_fields(path: Path) -> tuple[str, datetime | None]:
+    """(video code or "", date) from a page's front matter."""
     fm = re.match(r"\+\+\+\n(.*?)\n\+\+\+", path.read_text(encoding="utf-8"), re.S)
-    m = re.search(r"^date = (\S+)$", fm.group(1), re.M) if fm else None
-    return not m or datetime.fromisoformat(m.group(1)) <= now
+    head = fm.group(1) if fm else ""
+    code = re.search(r'^video_code = "(\w+)"', head, re.M)
+    date = re.search(r"^date = (\S+)$", head, re.M)
+    return code.group(1) if code else "", datetime.fromisoformat(date.group(1)) if date else None
+
+
+def public_codes() -> set[str]:
+    """Videos seen public on YouTube (videos.json is filled from the channel's public lists only)."""
+    return {c for c, v in json.loads((BLOG / "data" / "videos.json").read_text(encoding="utf-8")).items() if v.get("id")}
+
+
+def released(path: Path, now: datetime, public: set[str]) -> bool:
+    """A page is due when its date has passed; a post also needs its video to be public on YouTube."""
+    code, date = post_fields(path)
+    return (not date or date <= now) and (not code or code in public)
+
+
+def overdue(now: datetime, public: set[str]) -> dict[str, datetime]:
+    """Videos whose planned time passed over an hour ago but that are not public."""
+    found = {}
+    for path in (BLOG / "content" / "vi").rglob("*.md"):
+        code, date = post_fields(path)
+        if code and code not in public and date and (now - date).total_seconds() > 3600:
+            found[code] = date
+    return found
+
+
+def list_channel(py: Path) -> bool:
+    """Second look when a due video is missing from RSS (lag, or older than its 15 entries): list the channel."""
+    rows = []
+    for tab in ("videos", "shorts"):
+        r = run([str(py), "-X", "utf8", "-m", "yt_dlp", "--flat-playlist", "--print", "%(id)s\t%(title)s", f"{CHANNEL}/{tab}"])
+        if r.returncode:
+            return False
+        rows += r.stdout.splitlines()
+    with tempfile.TemporaryDirectory() as tmp:
+        tsv = Path(tmp) / "channel.tsv"
+        tsv.write_text("\n".join(rows), encoding="utf-8")
+        return run([sys.executable, "-X", "utf8", str(TOOLS / "fetch_videos.py"), "--tsv", str(tsv)]).returncode == 0
 
 
 def stage() -> list[str]:
     """Stage data/, released posts, and deletions. Return staged paths."""
-    now = datetime.now(timezone.utc)
+    now, public = datetime.now(timezone.utc), public_codes()
     run(["git", "add", "-A", "data"])
     run(["git", "add", "-u", "content"])  # edits and deletions of tracked pages
     live_codes = set()
     for path in (BLOG / "content").rglob("*.md"):
-        if released(path, now):
+        if released(path, now, public):
             run(["git", "add", str(path.relative_to(BLOG))])
             m = re.search(r'^video_code = "(\w+)"', path.read_text(encoding="utf-8"), re.M)
             if m:
@@ -95,11 +136,17 @@ def main() -> int:
         print("WARN blog: không đọc được RSS kênh, giữ ID video cũ")
     else:
         print("blog: " + (fetch.stdout.strip().splitlines() or ["(no output)"])[-1])
-        if "public early" in fetch.stdout:  # a video went out before its planned time: re-date its post now
+        if "off schedule" in fetch.stdout:  # a video went out on another day than planned: re-date its post now
             run([sys.executable, "-X", "utf8", str(TOOLS / "sync_posts.py")])
 
-    # Thời lượng video cho VideoObject.duration: cần yt-dlp (venv research), không có thì bỏ qua.
     ytpy = Path(os.environ.get("BINHAN_YTDLP_PY", r"D:/Projects/nguyenan97/.venv-ytresearch/Scripts/python.exe"))
+    late = overdue(datetime.now(timezone.utc), public_codes())
+    if late and ytpy.exists() and list_channel(ytpy):
+        late = overdue(datetime.now(timezone.utc), public_codes())
+    for code, date in sorted(late.items()):
+        print(f"TRỄ LỊCH {code}: lịch ghi {date:%d/%m %H:%M} nhưng video chưa công khai; bài viết tự chờ tới khi video công khai")
+
+    # Thời lượng video cho VideoObject.duration: cần yt-dlp (venv research), không có thì bỏ qua.
     if ytpy.exists():
         dur = run([str(ytpy), "-X", "utf8", str(TOOLS / "fetch_durations.py")])
         print("blog: " + ((dur.stdout.strip().splitlines() or ["(no output)"])[-1] if not dur.returncode else "WARN không lấy được thời lượng video"))
