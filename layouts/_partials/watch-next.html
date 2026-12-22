@@ -1,0 +1,14 @@
+{{- /* After a post: one long video on the same idea, then two Shorts from the same topic (the ones posted next, going round). */ -}}
+{{- $code := .Params.video_code }}{{ $topic := index (.Params.topics | default (slice "")) 0 }}
+{{- $codes := slice }}
+{{- range (index hugo.Data.watch_next $code | default (slice "L1" "L3")) }}
+  {{- if and (not $codes) (ne . $code) (index hugo.Data.videos .) (where site.RegularPages "Params.video_code" .) }}{{ $codes = slice . }}{{ end }}
+{{- end }}
+{{- $same := slice }}
+{{- range (where site.RegularPages "Params.format" "Short").ByDate }}
+  {{- if and (in .Params.topics $topic) (ne .Params.video_code $code) }}{{ $same = $same | append . }}{{ end }}
+{{- end }}
+{{- $later := where $same "Date" "gt" .Date }}{{ $earlier := where $same "Date" "le" .Date }}
+{{- range $later }}{{ $codes = $codes | append .Params.video_code }}{{ end }}
+{{- range $earlier }}{{ $codes = $codes | append .Params.video_code }}{{ end }}
+{{- partial "video-cards.html" (dict "codes" $codes "heading" (i18n "watchNext") "exclude" $code "topic" $topic) }}

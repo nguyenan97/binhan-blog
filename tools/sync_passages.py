@@ -3,6 +3,7 @@
 Stdlib only. Reads:
   tools/enchiridion/long-en.json   George Long's 1877 English text, 52 sections (public domain)
   tools/enchiridion/vi.md          the channel's reviewed Vietnamese translation, titles, notes
+  tools/enchiridion/related.json   hand-picked closest videos for sections no video reads
   <video>/research/claims.json     which videos quote which section (evidence_location)
 
 Writes content/vi/so-tay/doan-NN.md, content/en/enchiridion/section-NN.md and both index
@@ -119,7 +120,7 @@ def first_date(path: Path) -> str:
     return datetime.now(timezone(timedelta(hours=7))).strftime("%Y-%m-%dT00:00:00+07:00")
 
 
-def build(n: int, tr: dict, long_en: list[str], videos: list[str]) -> tuple[str, str, str, str]:
+def build(n: int, tr: dict, long_en: list[str], videos: list[str], related: list[str]) -> tuple[str, str, str, str]:
     key = f"ench-{n}"
     vi_name = f"doan-{n:02d}.md"
     en_name = f"section-{n:02d}.md"
@@ -134,6 +135,7 @@ def build(n: int, tr: dict, long_en: list[str], videos: list[str]) -> tuple[str,
             ("section_no", n),
             ("weight", n),
             ("videos", videos),
+            ("related", related),
             ("about", ["Epictetus"]),
         ],
         ["## Bản dịch", ""]
@@ -155,6 +157,7 @@ def build(n: int, tr: dict, long_en: list[str], videos: list[str]) -> tuple[str,
             ("section_no", n),
             ("weight", n),
             ("videos", videos),
+            ("related", related),
             ("about", ["Epictetus"]),
         ],
         ["## The text", ""]
@@ -200,11 +203,12 @@ def main() -> int:
     long_en = {int(k): [p.replace("\u2014", ", ").replace(" ,", ",") for p in v] for k, v in raw.items()}
     translations = parse_vi()
     used = section_videos()
+    near = json.loads((SRC / "related.json").read_text(encoding="utf-8"))  # closest videos for sections no video reads
     problems = 0
 
     files: dict[Path, str] = {}
     for n in sorted(translations):
-        vi_name, vi, en_name, en = build(n, translations[n], long_en[n], used.get(n, []))
+        vi_name, vi, en_name, en = build(n, translations[n], long_en[n], used.get(n, []), near.get(str(n), []))
         files[OUT_VI / vi_name] = vi
         files[OUT_EN / en_name] = en
     done = len(translations)

@@ -1,6 +1,8 @@
 +++
 title = "Chủ nghĩa Khắc kỷ là gì? Bắt đầu từ văn bản gốc"
 translationKey = "pillar-stoicism"
+lead_video = "L1"
+watch = ["L3", "L2", "L6"]
 slug = "chu-nghia-khac-ky-la-gi"
 description = "Chủ nghĩa Khắc kỷ là gì, ai sáng lập, ba tác giả Epictetus, Seneca, Marcus Aurelius viết gì, và Khắc kỷ không phải là kìm nén cảm xúc. Giải thích ngắn, dẫn từ văn bản gốc."
 answer = "Chủ nghĩa Khắc kỷ là một trường phái triết học ra đời ở Athens khoảng năm 300 trước Công nguyên, do Zeno xứ Citium sáng lập. Ý cốt lõi: hạnh phúc đến từ việc sống tốt, và sự bình an đến từ việc phân biệt điều nằm trong tay ta với điều không. Văn bản còn lại đầy đủ nhất là của ba người thời La Mã: Seneca, Epictetus và Marcus Aurelius."

@@ -12,14 +12,9 @@
   </header>
   <div class="row"><div class="col prose">{{ .Content }}</div></div>
   <div class="row"><div class="col">
-    {{- $videos := slice }}
-    {{- range .Params.videos }}{{ with index (where site.RegularPages "Params.video_code" .) 0 }}{{ $videos = $videos | append . }}{{ end }}{{ end }}
-    {{- with $videos }}
-    <section class="read-in">
-      <h2>{{ i18n "passageVideos" }}</h2>
-      <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span>{{ i18n (lower .Params.format) }}</span></li>{{ end }}</ul>
-    </section>
-    {{- end }}
+    {{- if .Params.videos }}{{ partial "video-cards.html" (dict "codes" .Params.videos "heading" (i18n "passageVideos")) }}{{ end }}
+    {{- $live := false }}{{ range .Params.videos }}{{ if and (index hugo.Data.videos .) (where site.RegularPages "Params.video_code" .) }}{{ $live = true }}{{ end }}{{ end }}
+    {{- if not $live }}{{ partial "video-cards.html" (dict "codes" .Params.related "heading" (i18n "relatedVideos")) }}{{ end }}
     {{ partial "ad.html" . }}
     <nav class="pager">
       {{ with $prev }}<a href="{{ .RelPermalink }}" rel="prev"><span>{{ i18n "sectionN" .Params.section_no }}</span>{{ .LinkTitle }}</a>{{ end }}

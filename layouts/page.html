@@ -7,18 +7,20 @@
       {{ with or .Params.answer .Description }}<p class="lede">{{ . }}</p>{{ end }}
     </div>
   </header>
-  {{ if .Params.format }}<div class="row"><div class="col">{{ partial "video.html" . }}</div></div>{{ end }}
+  {{ if or .Params.format .Params.lead_video }}<div class="row"><div class="col">{{ partial "video.html" . }}</div></div>{{ end }}
   <div class="row"><div class="col prose">{{ .Content }}</div></div>
   {{ if .Params.format }}
   <div class="row"><div class="col">
     {{ partial "passages.html" . }}
     {{ partial "ad.html" . }}
-    <p class="from-video">{{ i18n "fromVideo" }} <a href="{{ site.Params.youtube }}" rel="noopener">{{ i18n "watch" }}</a></p>
+    <p class="from-video">{{ i18n "fromVideo" }} <a href="{{ site.Params.youtube }}?sub_confirmation=1" rel="noopener">{{ i18n "subscribe" }}</a></p>
+    {{ partial "watch-next.html" . }}
     <nav class="pager">
       {{ with .PrevInSection }}<a href="{{ .RelPermalink }}" rel="prev"><span>{{ i18n "prev" }}</span>{{ .Title }}</a>{{ end }}
       {{ with .NextInSection }}<a href="{{ .RelPermalink }}" rel="next"><span>{{ i18n "next" }}</span>{{ .Title }}</a>{{ end }}
     </nav>
   </div></div>
   {{ end }}
+  {{ with .Params.watch }}<div class="row"><div class="col">{{ partial "video-cards.html" (dict "codes" . "heading" (i18n "watchStart")) }}</div></div>{{ end }}
 </article>
 {{ end }}

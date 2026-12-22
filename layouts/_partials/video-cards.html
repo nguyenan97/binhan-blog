@@ -1,0 +1,29 @@
+{{- /* Video cards that open on YouTube, so the viewer can go on to the next video. In: codes, heading, max, exclude, topic. Unreleased videos are skipped. */ -}}
+{{- $pages := slice }}{{ $seen := slice (.exclude | default "") }}{{ $max := .max | default 3 }}
+{{- range .codes }}{{ $c := . }}
+{{- if and (not (in $seen $c)) (lt (len $pages) $max) (index hugo.Data.videos $c) }}
+{{- with index (where site.RegularPages "Params.video_code" $c) 0 }}{{ $pages = $pages | append . }}{{ $seen = $seen | append $c }}{{ end }}
+{{- end }}{{ end }}
+{{- $pl := index hugo.Data.playlists (.topic | default "") }}
+{{- if $pages }}
+<section class="watch">
+  <h2>{{ .heading }}</h2>
+  <ul>
+  {{- range $pages }}
+  {{- $v := index hugo.Data.videos .Params.video_code }}{{ $short := eq $v.format "Short" }}
+  {{- $list := index hugo.Data.playlists (index (.Params.topics | default (slice "")) 0) }}
+  {{- $url := cond $short (printf "https://www.youtube.com/shorts/%s" $v.id) (printf "https://www.youtube.com/watch?v=%s%s" $v.id (cond (ne $list nil) (printf "&list=%s" $list) "")) }}
+    <li class="is-{{ lower $v.format }}">
+      <a class="card" href="{{ $url }}" rel="noopener">
+        <span class="thumb"><img src="https://i.ytimg.com/vi/{{ $v.id }}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"></span>
+        <span class="card-title">{{ .Title }}</span>
+      </a>
+      <span class="card-meta">{{ i18n (lower $v.format) }}{{ with $v.duration }}, {{ if ge . 60 }}{{ i18n "minutes" (math.Round (div (float .) 60)) }}{{ else }}{{ i18n "seconds" . }}{{ end }}{{ end }}. <a href="{{ .RelPermalink }}">{{ i18n "readPost" }}</a></span>
+    </li>
+  {{- end }}
+  </ul>
+  {{- with $pl }}
+  <p class="playlist"><a href="https://www.youtube.com/playlist?list={{ . }}" rel="noopener">{{ i18n "playlistLink" $.topic }}</a></p>
+  {{- end }}
+</section>
+{{- end }}

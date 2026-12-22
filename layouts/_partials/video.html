@@ -1,10 +1,21 @@
-{{- with index hugo.Data.videos (.Params.video_code | default "") }}
+{{- with index hugo.Data.videos (or .Params.video_code .Params.lead_video "") }}
 {{- $short := eq .format "Short" }}
 <figure class="video {{ cond $short "video-short" "video-long" }}">
   <a class="video-poster" href="{{ cond $short (printf "https://www.youtube.com/shorts/%s" .id) (printf "https://www.youtube.com/watch?v=%s" .id) }}" data-id="{{ .id }}" aria-label="{{ i18n "playVideo" }}: {{ $.Title }}">
     <img src="https://i.ytimg.com/vi/{{ .id }}/hqdefault.jpg" alt="" fetchpriority="high" decoding="async" width="480" height="360">
     <span class="play" aria-hidden="true"></span>
   </a>
+  <figcaption>
+    <a class="on-youtube" href="{{ cond $short (printf "https://www.youtube.com/shorts/%s" .id) (printf "https://www.youtube.com/watch?v=%s" .id) }}" rel="noopener">{{ i18n "watch" }}</a>
+    <a href="{{ site.Params.youtube }}?sub_confirmation=1" rel="noopener">{{ i18n "subscribe" }}</a>
+  </figcaption>
+  {{- $id := .id }}
+  {{- with $.Params.chapters }}
+  <details class="chapters">
+    <summary>{{ i18n "chapters" (len .) }}</summary>
+    <ol>{{ range . }}{{ $s := int (index . 0) }}<li><a href="https://www.youtube.com/watch?v={{ $id }}&t={{ $s }}s" rel="noopener"><span>{{ div $s 60 }}:{{ printf "%02d" (mod $s 60) }}</span> {{ index . 1 }}</a></li>{{ end }}</ol>
+  </details>
+  {{- end }}
 </figure>
 <script>
 document.querySelectorAll('.video-poster').forEach(function (a) {

@@ -292,6 +292,11 @@ def article_fields(article: dict | None) -> list[tuple[str, str]]:
     return fields
 
 
+def chapter_list(chapters: list[tuple[int, str]]) -> str:
+    """Front matter for the clickable timestamps under a long video."""
+    return "[" + ", ".join(f"[{toml_str(str(t))}, {toml_str(name)}]" for t, name in chapters) + "]"
+
+
 def build(row: dict, dossier: Path, videos: dict) -> dict:
     code = row["code"]
     video = videos.get(code, {})
@@ -311,8 +316,10 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
         body, placed = paragraphs, 0
     draft = "chưa upload" in row["status"] and not video.get("id")
     slug = re.sub(r"^[sl]\d+-", "", dossier.name)
+    # Released earlier than planned (seen in the public feed by fetch_videos.py): the post follows the video.
+    date = min(row["date"], video.get("published") or row["date"])
     common = [
-        ("date", row["date"]),
+        ("date", date),
         ("draft", "true" if draft else "false"),
         ("translationKey", toml_str(code)),
         ("video_code", toml_str(code)),
@@ -324,6 +331,8 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
     vi_fields = [("title", toml_str(row["title"])),
                  ("description", toml_str((art_vi or {}).get("description") or summary)), *common,
                  *article_fields(art_vi)]
+    if long and chapters:
+        vi_fields.append(("chapters", chapter_list(chapters)))
     if topic:
         vi_fields.append(("topics", f"[{toml_str(topic)}]"))
     result = {
@@ -352,6 +361,8 @@ def build(row: dict, dossier: Path, videos: dict) -> dict:
             en_fields = [("title", toml_str(title)),
                          ("description", toml_str((art_en or {}).get("description") or summary_en)), *common,
                          *article_fields(art_en)]
+            if long and chapters_en:
+                en_fields.append(("chapters", chapter_list(chapters_en)))
             if topic in TOPIC_EN:
                 en_fields.append(("topics", f"[{toml_str(TOPIC_EN[topic])}]"))
             result["en"] = (OUT_EN / f"{slugify(title)}.md",

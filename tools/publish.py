@@ -95,6 +95,8 @@ def main() -> int:
         print("WARN blog: không đọc được RSS kênh, giữ ID video cũ")
     else:
         print("blog: " + (fetch.stdout.strip().splitlines() or ["(no output)"])[-1])
+        if "public early" in fetch.stdout:  # a video went out before its planned time: re-date its post now
+            run([sys.executable, "-X", "utf8", str(TOOLS / "sync_posts.py")])
 
     # Thời lượng video cho VideoObject.duration: cần yt-dlp (venv research), không có thì bỏ qua.
     ytpy = Path(os.environ.get("BINHAN_YTDLP_PY", r"D:/Projects/nguyenan97/.venv-ytresearch/Scripts/python.exe"))

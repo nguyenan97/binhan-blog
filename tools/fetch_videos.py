@@ -21,7 +21,7 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 BLOG = Path(__file__).resolve().parents[1]
@@ -88,8 +88,17 @@ def main() -> int:
     added = 0
     known_ids = {v.get("id") for v in videos.values()}
     formats = {code: fmt for code, fmt in titles.values()}
+    code_of = {v.get("id"): c for c, v in videos.items()}
+    now = datetime.now(timezone.utc)
     for vid, title, published in feed:
         if vid in known_ids:
+            code = code_of[vid]
+            planned = dates.get(code)
+            if published and planned and published <= now < planned and not videos[code].get("published"):
+                # Public before its planned time (the feed lists public videos only): release the post too.
+                videos[code]["published"] = published.astimezone(planned.tzinfo).isoformat(timespec="seconds")
+                added += 1
+                print(f"{code:>4} public early: {videos[code]['published']}")
             continue
         key = norm(title)
         hit = titles.get(key)

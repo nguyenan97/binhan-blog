@@ -1,6 +1,8 @@
 +++
 title = "What Is Stoicism? Start With the Original Texts"
 translationKey = "pillar-stoicism"
+lead_video = "L1"
+watch = ["L3", "L2", "L6"]
 slug = "what-is-stoicism"
 description = "What Stoicism is, who founded it, what Epictetus, Seneca and Marcus Aurelius wrote, and why Stoicism is not suppressing emotions. A short guide built on the original texts."
 answer = "Stoicism is a school of philosophy founded in Athens around 300 BC by Zeno of Citium. Its core idea: a good life comes from living well, and peace comes from separating what is in our control from what is not. The most complete surviving texts come from three Roman-era Stoics: Seneca, Epictetus and Marcus Aurelius."

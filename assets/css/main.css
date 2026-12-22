@@ -160,3 +160,41 @@ main, .masthead, .colophon { width: min(100% - 3rem, calc(var(--margin) + var(--
 }
 
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* Ways on to YouTube: buttons under a video, chapter times, and cards at the end of a page. */
+.video figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.4rem; margin-top: .9rem; font-size: 1rem; }
+.video figcaption a { display: inline-block; padding-block: .55rem; }
+.video figcaption .on-youtube { padding-inline: 1.1rem; background: var(--verdigris); color: #fff; text-decoration: none; }
+.video figcaption .on-youtube:hover { background: var(--ink); }
+.video-short figcaption { max-width: 19rem; }
+.chapters { margin-top: .8rem; font-size: 1rem; }
+.chapters summary { cursor: pointer; padding-block: .35rem; color: var(--ink-soft); font-style: italic; }
+.chapters ol { margin: .4rem 0 0; padding: 0; list-style: none; }
+.chapters li a { display: flex; gap: .9rem; padding-block: .32rem; line-height: 1.4; color: var(--ink); text-decoration: none; }
+.chapters li a:hover { color: var(--verdigris); }
+.chapters li span { flex: 0 0 3.2rem; text-align: right; color: var(--verdigris); font-variant-numeric: tabular-nums lining-nums; }
+.watch { margin: 3rem 0; padding-top: 1.1rem; border-top: 1px solid var(--ink); }
+.watch h2 { margin: 0 0 1rem; font-size: 1.4rem; line-height: 1.3; font-weight: 600; font-variation-settings: "opsz" 36; }
+/* A shelf of equal-height pictures: long videos 16:9, Shorts square. */
+.watch ul { display: flex; gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.watch .is-long { flex: 16 1 0; max-width: 22rem; }
+.watch .is-short { flex: 9 1 0; max-width: 12.375rem; }
+.card { display: block; color: var(--ink); text-decoration: none; }
+.card:hover { color: var(--verdigris); }
+.thumb { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* YouTube pads a Short's thumbnail to 4:3: zoom to the vertical picture, on the band that holds its title. */
+.is-short .thumb { aspect-ratio: 1; }
+.is-short .thumb img { width: 237%; max-width: none; height: auto; margin: -30% 0 0 -68.5%; }
+.card-title { display: block; margin-top: .6rem; font-size: 1.05rem; line-height: 1.32; font-weight: 500; }
+.card-meta { display: block; margin-top: .3rem; font-size: .9rem; color: var(--ink-soft); }
+.card-meta a { display: inline-block; padding-block: 2px; }
+.playlist { margin: 1.4rem 0 0; font-size: 1rem; }
+@media (max-width: 640px) {
+  .watch ul { flex-direction: column; gap: 1.2rem; }
+  .watch li, .watch li:is(.is-long, .is-short) { display: grid; grid-template-columns: 8rem 1fr; grid-template-rows: auto 1fr; column-gap: 1rem; flex: none; max-width: none; }
+  .watch .thumb { align-self: start; }
+  .watch .card { display: contents; }
+  .watch .thumb { grid-row: 1 / span 2; }
+  .watch .card-title { margin-top: 0; font-size: 1rem; }
+}
