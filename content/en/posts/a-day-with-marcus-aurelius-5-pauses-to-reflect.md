@@ -6,6 +6,7 @@ draft = false
 translationKey = "L3"
 video_code = "L3"
 format = "Long"
+chapters = [["0", "An emperor who didn't want to get up"], ["22", "The writer: Marcus Aurelius"], ["47", "Stop 1: Waking up"], ["122", "Stop 2: Before meeting others"], ["182", "Stop 3: Starting work"], ["272", "Stop 4: When irritation strikes"], ["404", "Stop 5: The present"], ["446", "Ending the day: bedtime reading"], ["487", "Summary and a 7-day exercise"], ["529", "Closing"]]
 topics = ["Emotions"]
 +++
 

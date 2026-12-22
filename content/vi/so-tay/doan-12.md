@@ -8,6 +8,7 @@ translationKey = "ench-12"
 section_no = 12
 weight = 12
 videos = []
+related = ["L1", "S18", "S8"]
 about = ["Epictetus"]
 +++
 

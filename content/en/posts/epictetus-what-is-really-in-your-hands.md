@@ -6,6 +6,7 @@ draft = false
 translationKey = "L1"
 video_code = "L1"
 format = "Long"
+chapters = [["0", "The question"], ["21", "The man who wrote the list"], ["64", "Reading the opening section"], ["123", "What it means"], ["251", "The common misreading"], ["317", "Five short sections"], ["490", "Four situations"], ["551", "A 7-day exercise"], ["561", "Closing"]]
 topics = ["Control"]
 +++
 

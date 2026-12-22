@@ -6,6 +6,7 @@ draft = false
 translationKey = "L4"
 video_code = "L4"
 format = "Long"
+chapters = [["0", "Một cuộc gọi về nhà"], ["22", "Lời hẹn từ bài đầu tiên"], ["42", "Đọc từ bản nào"], ["61", "Sổ tay 3: chiếc bình đất nung"], ["94", "Vì sao câu ấy khiến ta khựng lại"], ["156", "Thử với một cuộc gọi"], ["197", "Sổ tay 11: khách trọ và quán trọ"], ["258", "Khi một người bạn đang buồn"], ["317", "Seneca, Thư 63 gửi Lucilius"], ["402", "Ba tình huống trong nhà"], ["465", "Bài tập một tuần"], ["530", "Khép lại"]]
 topics = ["Cảm xúc"]
 +++
 

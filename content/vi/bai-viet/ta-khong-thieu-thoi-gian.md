@@ -6,6 +6,7 @@ draft = false
 translationKey = "L2"
 video_code = "L2"
 format = "Long"
+chapters = [["0", "Câu nói quen"], ["22", "Một phép tính nhỏ"], ["38", "Người viết: Seneca"], ["54", "Đọc đoạn mở đầu"], ["100", "Những cách đánh mất đời"], ["161", "Ranh giới"], ["184", "Phép tính của ông lão trăm tuổi"], ["290", "Thứ vô hình"], ["407", "Bức thư đầu tiên"], ["485", "Thời gian không mất"], ["532", "Ba câu hỏi và bài tập 7 ngày"], ["568", "Kết"]]
 topics = ["Thời gian"]
 +++
 

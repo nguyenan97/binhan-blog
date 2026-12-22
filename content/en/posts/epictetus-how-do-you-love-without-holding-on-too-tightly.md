@@ -6,6 +6,7 @@ draft = false
 translationKey = "L4"
 video_code = "L4"
 format = "Long"
+chapters = [["0", "A call home"], ["22", "A promise from the first episode"], ["42", "Which texts are we reading?"], ["61", "Handbook 3: the clay pot"], ["94", "Why those words make us pause"], ["156", "Trying it with a phone call"], ["197", "Handbook 11: the guest and the inn"], ["258", "When a friend is upset"], ["317", "Seneca, Letter 63 to Lucilius"], ["402", "Three situations at home"], ["465", "A one-week exercise"], ["530", "Closing"]]
 topics = ["Emotions"]
 +++
 

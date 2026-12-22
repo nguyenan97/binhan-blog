@@ -6,6 +6,7 @@ draft = false
 translationKey = "L3"
 video_code = "L3"
 format = "Long"
+chapters = [["0", "Một hoàng đế không muốn dậy"], ["22", "Người viết: Marcus Aurelius"], ["47", "Điểm dừng 1: Thức dậy"], ["122", "Điểm dừng 2: Trước khi gặp người"], ["182", "Điểm dừng 3: Khi bắt tay vào việc"], ["272", "Điểm dừng 4: Lúc bực bội"], ["404", "Điểm dừng 5: Hiện tại"], ["446", "Khép ngày: đọc gì trước khi ngủ"], ["487", "Tóm lại và bài tập 7 ngày"], ["529", "Kết"]]
 topics = ["Cảm xúc"]
 +++
 

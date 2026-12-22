@@ -6,6 +6,7 @@ draft = false
 translationKey = "L1"
 video_code = "L1"
 format = "Long"
+chapters = [["0", "Câu hỏi"], ["21", "Người viết danh sách"], ["64", "Đọc đoạn mở đầu"], ["123", "Giải nghĩa"], ["251", "Chỗ hay bị hiểu sai"], ["317", "Năm đoạn ngắn"], ["490", "Bốn tình huống"], ["551", "Bài tập 7 ngày"], ["561", "Kết"]]
 topics = ["Kiểm soát"]
 +++
 
