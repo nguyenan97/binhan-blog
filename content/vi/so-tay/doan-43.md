@@ -7,7 +7,7 @@ type = "passage"
 translationKey = "ench-43"
 section_no = 43
 weight = 43
-videos = []
+videos = ["L8"]
 related = ["L6", "S13", "S4"]
 about = ["Epictetus"]
 +++
