@@ -14,6 +14,8 @@ Bình An là kênh YouTube đọc và diễn giải triết học Khắc kỷ t�
 
 Nội dung là chia sẻ cách đọc một trường phái triết học, không thay cho tư vấn tâm lý hay y tế.
 
-## Xem video
+## Xem và theo dõi
 
-Kênh YouTube: <https://www.youtube.com/@binhan.khacky>
+- Kênh YouTube: <https://www.youtube.com/@binhan.khacky>
+- Facebook: <https://www.facebook.com/binhan.anlac/>
+- TikTok: <https://www.tiktok.com/@binhan.khacky>

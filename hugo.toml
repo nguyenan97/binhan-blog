@@ -17,6 +17,8 @@ topic = "topics"
 
 [params]
 youtube = "https://www.youtube.com/@binhan.khacky"
+facebook = "https://www.facebook.com/binhan.anlac/"
+tiktok = "https://www.tiktok.com/@binhan.khacky"
 # Quảng cáo tắt khi để trống. Điền khi tài khoản AdSense duyệt site này.
 adsenseClient = ""
 adsenseSlot = ""

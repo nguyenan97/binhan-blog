@@ -16,4 +16,6 @@ This is a way of reading a school of philosophy, not a replacement for psycholog
 
 ## Watch the videos
 
-YouTube: <https://www.youtube.com/@binhan.khacky>
+- YouTube, with English subtitles and audio: <https://www.youtube.com/@binhan.khacky>
+- Facebook, in Vietnamese: <https://www.facebook.com/binhan.anlac/>
+- TikTok, in Vietnamese: <https://www.tiktok.com/@binhan.khacky>
